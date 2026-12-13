@@ -399,44 +399,47 @@ objetivo=Coordenar as seis FTs e verificar a publicação da v0.1.19.
 plano=constructor/reports/FT-125.md
 pendencias=FT-126–131 concluídas para publicação.
 
-FT-126|nome=README de consumidores|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+FT-126|nome=README de consumidores|tipo=implementacao_normativa|escopo=Tecnico|status=concluido|criado_em=20261213.225645|autorizacao=humana
 origem=.ia.rules/state/requests/FT-126/request.md
 objetivo=Especificar identidade, orientação e manutenção verificáveis com ativação sob demanda.
 issue_id=github:Axiotrel/agents.md#18
 issue_repo=Axiotrel/agents.md
 issue_number=18
 issue_url=https://github.com/Axiotrel/agents.md/issues/18
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 plano=constructor/reports/FT-125.md
 resultado=RCF §27.1 validado e mapeado; etapa RCF concluída.
-pendencias=Projeção em src aguarda autorização humana posterior ao commit do RCF.
+resultado_norma=Rota de README distribuída, bootstrap integrado e procedimento permanente verificável.
+verificacoes=constructor/reports/FT-125.md
 
-FT-127|nome=Ciclo de vida do RCF modular|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+FT-127|nome=Ciclo de vida do RCF modular|tipo=implementacao_normativa|escopo=Tecnico|status=concluido|criado_em=20261213.225645|autorizacao=humana
 origem=.ia.rules/state/requests/FT-127/request.md
 objetivo=Especificar índice, módulos, preservação, descoberta e exceções.
 issue_id=github:Axiotrel/agents.md#19
 issue_repo=Axiotrel/agents.md
 issue_number=19
 issue_url=https://github.com/Axiotrel/agents.md/issues/19
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 plano=constructor/reports/FT-125.md
 resultado=RCF §27.2 validado e mapeado; etapa RCF concluída.
-pendencias=Projeção em src aguarda autorização humana posterior ao commit do RCF.
+resultado_norma=Rota de ciclo do RCF distribuída com entrada, exceções, migração e validação.
+verificacoes=constructor/reports/FT-125.md
 
-FT-128|nome=Estrutura contextual, portal, release e targets|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+FT-128|nome=Estrutura contextual, portal, release e targets|tipo=implementacao_normativa|escopo=Tecnico|status=concluido|criado_em=20261213.225645|autorizacao=humana
 origem=.ia.rules/state/requests/FT-128/request.md
 objetivo=Especificar layout, portal por estado documental, ZIP por release e matriz de targets.
 issue_id=github:Axiotrel/agents.md#20
 issue_repo=Axiotrel/agents.md
 issue_number=20
 issue_url=https://github.com/Axiotrel/agents.md/issues/20
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 plano=constructor/reports/FT-125.md
 resultado=RCF §27.3–27.5 validado e mapeado; etapa RCF concluída.
-pendencias=Projeção em src aguarda autorização humana posterior ao commit do RCF.
+resultado_norma=Rotas de layout, site, portal e targets e contrato do ZIP em release distribuídos.
+verificacoes=constructor/reports/FT-125.md
 
 FT-129|nome=README no consumidor de teste|tipo=implementacao_codigo|escopo=Tecnico|status=pendente|criado_em=20261213.225645
 origem=.ia.rules/state/requests/FT-126/request.md

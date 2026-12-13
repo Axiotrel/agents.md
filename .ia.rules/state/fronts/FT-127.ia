@@ -1,12 +1,13 @@
-FT-127|nome=Ciclo de vida do RCF modular|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+FT-127|nome=Ciclo de vida do RCF modular|tipo=implementacao_normativa|escopo=Tecnico|status=concluido|criado_em=20261213.225645|autorizacao=humana
 origem=.ia.rules/state/requests/FT-127/request.md
 objetivo=Especificar índice, módulos, preservação, descoberta e exceções.
 issue_id=github:Axiotrel/agents.md#19
 issue_repo=Axiotrel/agents.md
 issue_number=19
 issue_url=https://github.com/Axiotrel/agents.md/issues/19
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 plano=constructor/reports/FT-125.md
 resultado=RCF §27.2 validado e mapeado; etapa RCF concluída.
-pendencias=Projeção em src aguarda autorização humana posterior ao commit do RCF.
+resultado_norma=Rota de ciclo do RCF distribuída com entrada, exceções, migração e validação.
+verificacoes=constructor/reports/FT-125.md

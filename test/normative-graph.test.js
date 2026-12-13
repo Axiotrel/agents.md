@@ -60,7 +60,21 @@ function main() {
   assert.equal(index.generation.tokenizerVersion, "0.13.0");
   assert.equal(index.generation.encoding, "o200k_base");
   const editingPaths = index.paths.filter((route) => route.nodes.includes("scenario.normative-editing"));
-  assert.equal(index.paths.length - editingPaths.length, 45);
+  const consumerScenarios = [
+    "scenario.readme", "scenario.rcf-lifecycle", "scenario.repository-layout",
+    "scenario.institutional-site", "scenario.documentation-portal", "scenario.multiple-targets",
+  ];
+  const consumerPaths = index.paths.filter((route) => consumerScenarios.includes(route.terminal));
+  assert.deepEqual(consumerPaths.map(({ id, nodes }) => [id, nodes]), consumerScenarios.map((id, offset) =>
+    [`path-${String(47 + offset).padStart(3, "0")}`, ["core.agents", id]]));
+  for (const id of consumerScenarios) {
+    const node = discovery.nodes.find((candidate) => candidate.id === id);
+    assert.ok(node && node.type === "leaf" && node.triggers.length > 0);
+    assert.ok(!node.triggers.includes("always"));
+    assert.ok(discovery.edges.some((edge) => edge.to === id && edge.mode === "passive" && edge.condition !== "always"));
+    assert.equal(hash(path.join(root, "dist", node.path)), hash(path.join(root, "src", node.path)));
+  }
+  assert.equal(index.paths.length - editingPaths.length - consumerPaths.length, 45);
   assert.deepEqual(editingPaths.map(({ id, nodes }) => [id, nodes]), [
     ["path-046", ["core.agents", "scenario.normative-editing"]],
   ]);

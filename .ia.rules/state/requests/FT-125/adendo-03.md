@@ -1,0 +1,1 @@
+Sim, autorizo a projeção do §27 do RCF em src/ para as issues #18, #19 e #20. Siga o plano e publique a release v0.1.19 após implementar e validar todas as três.

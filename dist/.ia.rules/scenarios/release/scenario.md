@@ -18,6 +18,8 @@ O release DEVE materializar em `./.ia.rules/` versão atual explícita, manifest
 
 ## 3. Fluxo, rastreabilidade e hooks
 
+Toda release DEVE anexar ZIP próprio da versão com seleção exclusiva da documentação e do RCF correspondentes à revisão publicada. Gere o ZIP inclusive se o conteúdo repetir integralmente o anterior, além do pacote do produto e das notas. Identifique versão, revisão, seleção e hash. Valide o conteúdo antes da publicação e confira o anexo remoto após o upload. Uma retomada DEVE reconhecer o anexo íntegro da mesma versão e detectar conteúdo divergente. O número de ZIPs por release independe dos estados distintos do portal.
+
 Fluxo: validar versão/estado → hook `prepare` → build/notas/metadados → hook `verify` → tag → publicar asset/release como `latest` → hook `published` → commit `release:`. Falha DEVE impedir etapa dependente e manter vínculo auditável; tag/asset/release órfão DEVE ser detectado antes de nova execução. `latest` DEVE apontar somente ao release publicado mais recente; releases anteriores DEVEM preservar tag histórica.
 
 Antes do build, cada FT concluída correlacionada a issue em desenvolvimento DEVE receber `release=<versao>`; notas e manifesto DEVEM listar todas as identidades correlacionadas. Após publicar como `latest` e antes do commit `release:`, o workflow DEVE comentar versão e FT, marcar `agents:fixed` e fechar cada issue dessa versão, sem atingir issue de outra versão. Falha parcial bloqueia a finalização e retomada idempotente completa somente os efeitos ausentes.
