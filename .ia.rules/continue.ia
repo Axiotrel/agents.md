@@ -392,3 +392,81 @@ origem=.ia.rules/state/requests/FT-124/request.md
 plano=Confirmar release e identidade remota, normatizar, reconciliar manifesto e verificar o pacote real antes de publicar.
 resultado=Identidade canônica Axiotrel/agents.md confirmada pelo ID GitHub 1302084478; pacote e lock em 0.1.18. Predecessores preservados. Validação de metadados, projeção e seleção npm integrada antes da tag.
 verificacoes=bc0cb15; npm test com 33 suítes; npm pack com 170 arquivos; versão, proprietário e arquivo divergentes rejeitados; preparo sem lock e com locks v1/v3.
+
+FT-125|nome=Integração das issues de documentação e estrutura|tipo=validacao_integracao|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+origem=.ia.rules/state/requests/FT-125/request.md
+objetivo=Coordenar as seis FTs e verificar a publicação da v0.1.19.
+plano=constructor/reports/FT-125.md
+pendencias=FT-126–131 concluídas para publicação.
+
+FT-126|nome=README de consumidores|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+origem=.ia.rules/state/requests/FT-126/request.md
+objetivo=Especificar identidade, orientação e manutenção verificáveis com ativação sob demanda.
+issue_id=github:Axiotrel/agents.md#18
+issue_repo=Axiotrel/agents.md
+issue_number=18
+issue_url=https://github.com/Axiotrel/agents.md/issues/18
+issue_state=aprovada
+release=pendente
+plano=constructor/reports/FT-125.md
+pendencias=Validar o RCF e projetar a regra em src após autorização.
+
+FT-127|nome=Ciclo de vida do RCF modular|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+origem=.ia.rules/state/requests/FT-127/request.md
+objetivo=Especificar índice, módulos, preservação, descoberta e exceções.
+issue_id=github:Axiotrel/agents.md#19
+issue_repo=Axiotrel/agents.md
+issue_number=19
+issue_url=https://github.com/Axiotrel/agents.md/issues/19
+issue_state=aprovada
+release=pendente
+plano=constructor/reports/FT-125.md
+pendencias=Validar o RCF e projetar a regra em src após autorização.
+
+FT-128|nome=Estrutura contextual, portal, release e targets|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+origem=.ia.rules/state/requests/FT-128/request.md
+objetivo=Especificar layout, portal por estado documental, ZIP por release e matriz de targets.
+issue_id=github:Axiotrel/agents.md#20
+issue_repo=Axiotrel/agents.md
+issue_number=20
+issue_url=https://github.com/Axiotrel/agents.md/issues/20
+issue_state=aprovada
+release=pendente
+plano=constructor/reports/FT-125.md
+pendencias=Validar o RCF e projetar a regra em src após autorização.
+
+FT-129|nome=README no consumidor de teste|tipo=implementacao_codigo|escopo=Tecnico|status=pendente|criado_em=20261213.225645
+origem=.ia.rules/state/requests/FT-126/request.md
+objetivo=Integrar a rota README, verificar documentos reais e exemplos, testar disparos e distribuição.
+issue_id=github:Axiotrel/agents.md#18
+issue_repo=Axiotrel/agents.md
+issue_number=18
+issue_url=https://github.com/Axiotrel/agents.md/issues/18
+issue_state=aprovada
+release=pendente
+plano=constructor/reports/FT-125.md
+pendencias=Depende de FT-126 concluída e autorização posterior.
+
+FT-130|nome=RCF modular e leitores|tipo=implementacao_codigo|escopo=Tecnico|status=pendente|criado_em=20261213.225645
+origem=.ia.rules/state/requests/FT-127/request.md
+objetivo=Integrar índice e módulos a leitores e validação de referências, compatibilidade e rastreabilidade.
+issue_id=github:Axiotrel/agents.md#19
+issue_repo=Axiotrel/agents.md
+issue_number=19
+issue_url=https://github.com/Axiotrel/agents.md/issues/19
+issue_state=aprovada
+release=pendente
+plano=constructor/reports/FT-125.md
+pendencias=Depende de FT-127 concluída e autorização posterior.
+
+FT-131|nome=Geração documental, pacote e integração multiplataforma|tipo=implementacao_codigo|escopo=Tecnico|status=pendente|criado_em=20261213.225645
+origem=.ia.rules/state/requests/FT-128/request.md
+objetivo=Implementar no fluxo existente geração, histórico distinto, ZIP por versão e testes da matriz.
+issue_id=github:Axiotrel/agents.md#20
+issue_repo=Axiotrel/agents.md
+issue_number=20
+issue_url=https://github.com/Axiotrel/agents.md/issues/20
+issue_state=aprovada
+release=pendente
+plano=constructor/reports/FT-125.md
+pendencias=Depende de FT-128 concluída, seleção de fontes da FT-130 e autorização posterior.

@@ -1,0 +1,5 @@
+FT-125|nome=Integração das issues de documentação e estrutura|tipo=validacao_integracao|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+origem=.ia.rules/state/requests/FT-125/request.md
+objetivo=Coordenar as seis FTs e verificar a publicação da v0.1.19.
+plano=constructor/reports/FT-125.md
+pendencias=FT-126–131 concluídas para publicação.

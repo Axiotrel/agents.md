@@ -1,0 +1,11 @@
+FT-128|nome=Estrutura contextual, portal, release e targets|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+origem=.ia.rules/state/requests/FT-128/request.md
+objetivo=Especificar layout, portal por estado documental, ZIP por release e matriz de targets.
+issue_id=github:Axiotrel/agents.md#20
+issue_repo=Axiotrel/agents.md
+issue_number=20
+issue_url=https://github.com/Axiotrel/agents.md/issues/20
+issue_state=aprovada
+release=pendente
+plano=constructor/reports/FT-125.md
+pendencias=Validar o RCF e projetar a regra em src após autorização.

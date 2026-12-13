@@ -1,0 +1,1 @@
+Após implementar todas as issues, publique  release acrescentando 0.0.1 ao numero versinado.
