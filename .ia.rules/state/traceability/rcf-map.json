@@ -5429,13 +5429,13 @@
         "src/.ia.rules/scenarios/content-publication/scripts/documentation-portal.ts",
         "src/.ia.rules/scenarios/release/scripts/release-workflow.ts"
       ],
-      "commit": "",
+      "commit": "ee45ae75141876fba6331191a8ef450388fb545e",
       "ft": "FT-131",
       "id": "51b5a41ea66d377cf0979a0c",
       "line": 1850,
       "rcf": "RCF.md",
       "sentenceSha256": "eb664453346ca41963e6a1a55e5b0723064a40f5eb071bf7d835c6587b3df7fb",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -5443,13 +5443,13 @@
         "src/.ia.rules/scenarios/content-publication/scripts/documentation-portal.ts",
         "src/.ia.rules/scenarios/release/scripts/release-workflow.ts"
       ],
-      "commit": "",
+      "commit": "ee45ae75141876fba6331191a8ef450388fb545e",
       "ft": "FT-131",
       "id": "64318070fc820538f18f091e",
       "line": 1852,
       "rcf": "RCF.md",
       "sentenceSha256": "6513ff9a7f982dc5c59b7233ce929e73b4d9f2192b346de128cc26f7f8c986b2",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -5457,13 +5457,13 @@
         "src/.ia.rules/scenarios/content-publication/scripts/documentation-portal.ts",
         "src/.ia.rules/scenarios/release/scripts/release-workflow.ts"
       ],
-      "commit": "",
+      "commit": "ee45ae75141876fba6331191a8ef450388fb545e",
       "ft": "FT-131",
       "id": "7e1a1f5ce4ac675e3e09bdb5",
       "line": 1854,
       "rcf": "RCF.md",
       "sentenceSha256": "a598638749eda711c90b9523c940ac2bca150cb738a5ab7872e55293e46752e2",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
