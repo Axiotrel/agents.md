@@ -1,11 +1,11 @@
-FT-131|nome=Geração documental, pacote e integração multiplataforma|tipo=implementacao_codigo|escopo=Tecnico|status=pendente|criado_em=20261213.225645
+FT-131|nome=Geração documental, pacote e integração multiplataforma|tipo=implementacao_codigo|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645
 origem=.ia.rules/state/requests/FT-128/request.md
 objetivo=Implementar no fluxo existente geração, histórico distinto, ZIP por versão e testes da matriz.
 issue_id=github:Axiotrel/agents.md#20
 issue_repo=Axiotrel/agents.md
 issue_number=20
 issue_url=https://github.com/Axiotrel/agents.md/issues/20
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 plano=constructor/reports/FT-125.md
-pendencias=Depende de FT-128 concluída, seleção de fontes da FT-130 e autorização posterior.
+pendencias=Validar a implementação e integrar à release v0.1.19.

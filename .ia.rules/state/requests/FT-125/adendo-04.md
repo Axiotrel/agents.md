@@ -1,0 +1,1 @@
+Sim, autorizo as FTs técnicas 129–131. Siga o plano, implemente e valide as issues #18, #19 e #20 e publique a release v0.1.19 após o aceite das três.

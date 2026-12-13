@@ -2479,6 +2479,55 @@
         "destination-unique",
         "integrity-at-build"
       ]
+    },
+    {
+      "path": ".ia.rules/core/runtime/scripts/document-markdown.ts",
+      "profile": "consumer-runtime",
+      "destination": ".ia.rules/core/runtime/scripts/document-markdown.ts",
+      "purpose": "runtime reutilizavel no destino",
+      "roles": [
+        "final",
+        "constructor"
+      ],
+      "condition": "managed-command-or-scenario-runtime",
+      "ownership": "managed",
+      "validation": [
+        "source-exists",
+        "destination-unique",
+        "integrity-at-build"
+      ],
+      "language": "typescript",
+      "artifact": {
+        "destination": ".ia.rules/core/runtime/scripts/document-markdown.js",
+        "format": "commonjs",
+        "target": "node24",
+        "builder": "typescript@7.0.2+esbuild@0.28.1",
+        "bundle": true
+      }
+    },
+    {
+      "path": ".ia.rules/scenarios/content-publication/scripts/documentation-portal.ts",
+      "profile": "consumer-runtime",
+      "destination": ".ia.rules/scenarios/content-publication/scripts/documentation-portal.ts",
+      "purpose": "runtime reutilizavel no destino",
+      "roles": [
+        "final",
+        "constructor"
+      ],
+      "condition": "managed-command-or-scenario-runtime",
+      "ownership": "managed",
+      "validation": [
+        "source-exists",
+        "destination-unique",
+        "integrity-at-build"
+      ],
+      "language": "typescript",
+      "artifact": {
+        "destination": ".ia.rules/scenarios/content-publication/scripts/documentation-portal.js",
+        "format": "commonjs",
+        "target": "node24",
+        "builder": "typescript@7.0.2+esbuild@0.28.1"
+      }
     }
   ],
   "integrity": {

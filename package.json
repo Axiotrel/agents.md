@@ -211,6 +211,7 @@
   "devDependencies": {
     "@types/node": "26.1.1",
     "esbuild": "0.28.1",
+    "markdown-it": "14.3.3",
     "typescript": "7.0.2"
   }
 }

@@ -1,11 +1,11 @@
-FT-130|nome=RCF modular e leitores|tipo=implementacao_codigo|escopo=Tecnico|status=pendente|criado_em=20261213.225645
+FT-130|nome=RCF modular e leitores|tipo=implementacao_codigo|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645
 origem=.ia.rules/state/requests/FT-127/request.md
 objetivo=Integrar índice e módulos a leitores e validação de referências, compatibilidade e rastreabilidade.
 issue_id=github:Axiotrel/agents.md#19
 issue_repo=Axiotrel/agents.md
 issue_number=19
 issue_url=https://github.com/Axiotrel/agents.md/issues/19
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 plano=constructor/reports/FT-125.md
-pendencias=Depende de FT-127 concluída e autorização posterior.
+pendencias=Validar a implementação e integrar à release v0.1.19.

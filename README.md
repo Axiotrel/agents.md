@@ -241,6 +241,7 @@ O último comando deve retornar sucesso: `main` está no mesmo commit de `dev` o
 ## Normas
 
 - [RCF.md](RCF.md): contrato material do projeto.
+- [Guia de documentação e releases](docs/documentacao.md) para verificar o índice do RCF, gerar o portal e conferir o ZIP documental.
 - [AGENTS.md](AGENTS.md): governanca operacional aplicavel a este workspace.
 - [src/AGENTS.md](src/AGENTS.md): fonte do artefato normativo distribuivel.
 - [src/.ia.rules/core/update/scenario.md](src/.ia.rules/core/update/scenario.md): contrato de atualizacao automatica.
