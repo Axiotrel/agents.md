@@ -409,7 +409,8 @@ issue_url=https://github.com/Axiotrel/agents.md/issues/18
 issue_state=aprovada
 release=pendente
 plano=constructor/reports/FT-125.md
-pendencias=Validar o RCF e projetar a regra em src após autorização.
+resultado=RCF §27.1 validado e mapeado; etapa RCF concluída.
+pendencias=Projeção em src aguarda autorização humana posterior ao commit do RCF.
 
 FT-127|nome=Ciclo de vida do RCF modular|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
 origem=.ia.rules/state/requests/FT-127/request.md
@@ -421,7 +422,8 @@ issue_url=https://github.com/Axiotrel/agents.md/issues/19
 issue_state=aprovada
 release=pendente
 plano=constructor/reports/FT-125.md
-pendencias=Validar o RCF e projetar a regra em src após autorização.
+resultado=RCF §27.2 validado e mapeado; etapa RCF concluída.
+pendencias=Projeção em src aguarda autorização humana posterior ao commit do RCF.
 
 FT-128|nome=Estrutura contextual, portal, release e targets|tipo=implementacao_normativa|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
 origem=.ia.rules/state/requests/FT-128/request.md
@@ -433,7 +435,8 @@ issue_url=https://github.com/Axiotrel/agents.md/issues/20
 issue_state=aprovada
 release=pendente
 plano=constructor/reports/FT-125.md
-pendencias=Validar o RCF e projetar a regra em src após autorização.
+resultado=RCF §27.3–27.5 validado e mapeado; etapa RCF concluída.
+pendencias=Projeção em src aguarda autorização humana posterior ao commit do RCF.
 
 FT-129|nome=README no consumidor de teste|tipo=implementacao_codigo|escopo=Tecnico|status=pendente|criado_em=20261213.225645
 origem=.ia.rules/state/requests/FT-126/request.md

@@ -8,4 +8,5 @@ issue_url=https://github.com/Axiotrel/agents.md/issues/19
 issue_state=aprovada
 release=pendente
 plano=constructor/reports/FT-125.md
-pendencias=Validar o RCF e projetar a regra em src após autorização.
+resultado=RCF §27.2 validado e mapeado; etapa RCF concluída.
+pendencias=Projeção em src aguarda autorização humana posterior ao commit do RCF.
