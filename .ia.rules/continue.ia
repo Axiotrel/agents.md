@@ -393,11 +393,12 @@ plano=Confirmar release e identidade remota, normatizar, reconciliar manifesto e
 resultado=Identidade canônica Axiotrel/agents.md confirmada pelo ID GitHub 1302084478; pacote e lock em 0.1.18. Predecessores preservados. Validação de metadados, projeção e seleção npm integrada antes da tag.
 verificacoes=bc0cb15; npm test com 33 suítes; npm pack com 170 arquivos; versão, proprietário e arquivo divergentes rejeitados; preparo sem lock e com locks v1/v3.
 
-FT-125|nome=Integração das issues de documentação e estrutura|tipo=validacao_integracao|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645|autorizacao=humana
+FT-125|nome=Integração das issues de documentação e estrutura|tipo=validacao_integracao|escopo=Tecnico|status=concluido|criado_em=20261213.225645|autorizacao=humana
 origem=.ia.rules/state/requests/FT-125/request.md
 objetivo=Coordenar as seis FTs e verificar a publicação da v0.1.19.
 plano=constructor/reports/FT-125.md
-pendencias=FT-126–131 concluídas para publicação.
+resultado=Release v0.1.19 publicada como latest, três issues encerradas e anexos conferidos contra a tag.
+verificacoes=constructor/reports/FT-125.md
 
 FT-126|nome=README de consumidores|tipo=implementacao_normativa|escopo=Tecnico|status=concluido|criado_em=20261213.225645|autorizacao=humana
 origem=.ia.rules/state/requests/FT-126/request.md
