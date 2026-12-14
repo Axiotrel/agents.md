@@ -1,0 +1,1 @@
+Autorizo a FT-133. Valide a consulta por modo e a compatibilidade legada, corrija a origem do pacote para Axiotrel/agents.md e publique a v0.1.21 após o aceite. Avise o chat de origem quando a release estiver publicada.

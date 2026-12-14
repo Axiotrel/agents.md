@@ -108,6 +108,21 @@ async function main() {
     });
     assert.equal(fs.existsSync(local), false);
 
+    // O backend conclui a atualização antes de o wrapper revisar os aliases locais.
+    const backend = require("../.ia.rules/core/runtime/scripts/update-agents");
+    const originalMain = backend.main;
+    const successor = { schema: 1, upstreamRepository: "next/repository", predecessorRepositories: ["new/repository"] };
+    try {
+      backend.main = async () => {
+        fs.writeFileSync(path.join(root, ".ia.rules/core/update/upstream.json"), JSON.stringify(successor));
+        fs.writeFileSync(path.join(root, "package.json"), planPackageMigration(root, successor).content);
+      };
+      await require("../.ia.rules/core/runtime/scripts/autoupdate").main([], { rootDir: root });
+      assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root, "package.json"))).agentsUpstream, successor);
+    } finally {
+      backend.main = originalMain;
+    }
+
     const collision = path.join(root, ".ia.rules", "meta", "build.md");
     fs.mkdirSync(path.dirname(collision), { recursive: true });
     fs.writeFileSync(collision, "customizacao local\n", "utf8");

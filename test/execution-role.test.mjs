@@ -139,6 +139,35 @@ try {
 
 // O host entrega a obrigação somente ao Supervisor. O provedor conserva a verificação técnica.
 const supervisorRules = loadExecutionRole({ ...identity, supervisor }, root).rules.at(-1);
+// As chamadas vêm dos exemplos realmente entregues a um Supervisor sem histórico.
+const modeRequests = [...supervisorRules.matchAll(/`(\{"memory_mode":"[^"]+"\})` para (análise|edição)/gu)]
+  .map(([, json, unit]) => [unit, JSON.parse(json)]);
+assert.deepEqual(modeRequests, [["análise", {memory_mode:"read-only"}], ["edição", {memory_mode:"write"}]]);
+const lessons = new Map([
+  ["read-only", [{kind:"CONTEXT_CAPACITY", occurrences:2, action:"Dimensione a leitura."}]],
+  ["write", [{kind:"VERIFIER_FAILED", occurrences:1, action:"Confira a edição."}]],
+]);
+const memoryHost = {authorize({name, args}) {
+  assert.equal(name, "local_monitor");
+  return () => ({operational_memory: lessons.get(args.memory_mode) ?? []});
+}};
+for (const [, args] of modeRequests) {
+  const response = operations.invokeOperation(sup, root, memoryHost, "local_monitor", args);
+  assert.deepEqual(response.operational_memory, lessons.get(args.memory_mode));
+  assert.throws(() => operations.invokeOperation(worker, root, memoryHost, "local_monitor", args));
+}
+lessons.clear();
+assert.deepEqual(operations.invokeOperation(sup, root, memoryHost, "local_monitor", modeRequests[0][1]).operational_memory, []);
+const legacyHost = {authorize({name, args}) {
+  assert.equal(name, "local_monitor");
+  assert.deepEqual(args, {});
+  return () => ({jobs_retained:0});
+}};
+assert.deepEqual(operations.invokeOperation(sup, root, legacyHost, "local_monitor", {}), {jobs_retained:0});
+for (const term of ["contrato de ferramentas anunciado", "como hipótese", "capacidade ausente",
+  "consulta indisponível", "ausência de ocorrências", "Prossiga com o planejamento vigente"]) {
+  assert.ok(supervisorRules.includes(term), "Orientação ausente na entrega: " + term);
+}
 const handoffRule = supervisorRules.split("**N7C.**")[0];
 for (const term of ["handoff.final_message", "mesmo job_id, raiz, conversa e turno", "monitor_url",
   "monitor_index_url", "Retomada anterior", "ação, resultado comprovado, estado e saldo", "primeiro repasse sem retomada",
