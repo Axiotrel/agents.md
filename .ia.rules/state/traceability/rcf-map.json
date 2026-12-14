@@ -5294,6 +5294,32 @@
     },
     {
       "artifacts": [
+        "src/.ia.rules/resources/execution-role/supervisor.md"
+      ],
+      "commit": "",
+      "ft": "FT-132",
+      "id": "737c1e61a70928765e739be3",
+      "line": 1818,
+      "rcf": "RCF.md",
+      "sentenceSha256": "68a2889494166289358d1d1eb61db99c952cbcf283692e1b4e1d1d011bfaea87",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "src/.ia.rules/resources/execution-role/supervisor.md"
+      ],
+      "commit": "",
+      "ft": "FT-132",
+      "id": "7c1a0f7531141e29ec83a821",
+      "line": 1820,
+      "rcf": "RCF.md",
+      "sentenceSha256": "3851d5d77964b00c68a1c4b9e6447803479bf45c9a0072de569665ae1aaab051",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "src/.ia.rules/scenarios/governance/readme/scenario.md"
       ],
       "commit": "c26c0616fc4478adfdd09425ee3b57b48460fec6",
