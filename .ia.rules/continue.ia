@@ -481,3 +481,25 @@ plano=constructor/reports/FT-125.md
 resultado=Portal por conteúdo, ZIP exclusivo, origem fixada e targets exercitados em consumidores.
 correcao_pos_release=.ia.rules/state/requests/FT-128/adendo-02.md
 verificacoes=constructor/reports/FT-125.md
+
+FT-132|nome=Supervisor deve descobrir e consultar seletivamente lições operacionais anunciadas pelo provedor|escopo=Tecnico|prioridade=alta|status=em_andamento|inicio=20261214.015513|atualizacao=20261214.015513|tipo=implementacao_normativa
+issue_id=github:jcempro/agents.md#21
+issue_repo=jcempro/agents.md
+issue_number=21
+issue_url=https://github.com/jcempro/agents.md/issues/21
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-132/request.md
+objetivo=Especificar no RCF §25 e na fonte do Supervisor a descoberta e consulta delimitada de lições antes do despacho.
+plano=constructor/reports/FT-132.md
+
+FT-133|nome=Aceite da memória seletiva na distribuição|tipo=integracao|escopo=Tecnico|status=pendente
+issue_id=github:jcempro/agents.md#21
+issue_repo=jcempro/agents.md
+issue_number=21
+issue_url=https://github.com/jcempro/agents.md/issues/21
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-132/request.md
+objetivo=Validar entrega e consumo por unidade, isolamento, legado e release patch da issue 21.
+plano=constructor/reports/FT-132.md
