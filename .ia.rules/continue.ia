@@ -407,7 +407,7 @@ issue_repo=Axiotrel/agents.md
 issue_number=18
 issue_url=https://github.com/Axiotrel/agents.md/issues/18
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.19
 plano=constructor/reports/FT-125.md
 resultado=RCF §27.1 validado e mapeado; etapa RCF concluída.
 resultado_norma=Rota de README distribuída, bootstrap integrado e procedimento permanente verificável.
@@ -421,7 +421,7 @@ issue_repo=Axiotrel/agents.md
 issue_number=19
 issue_url=https://github.com/Axiotrel/agents.md/issues/19
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.19
 plano=constructor/reports/FT-125.md
 resultado=RCF §27.2 validado e mapeado; etapa RCF concluída.
 resultado_norma=Rota de ciclo do RCF distribuída com entrada, exceções, migração e validação.
@@ -435,13 +435,13 @@ issue_repo=Axiotrel/agents.md
 issue_number=20
 issue_url=https://github.com/Axiotrel/agents.md/issues/20
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.19
 plano=constructor/reports/FT-125.md
 resultado=RCF §27.3–27.5 validado e mapeado; etapa RCF concluída.
 resultado_norma=Rotas de layout, site, portal e targets e contrato do ZIP em release distribuídos.
 verificacoes=constructor/reports/FT-125.md
 
-FT-129|nome=README no consumidor de teste|tipo=implementacao_codigo|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645
+FT-129|nome=README no consumidor de teste|tipo=implementacao_codigo|escopo=Tecnico|status=concluido|criado_em=20261213.225645
 origem=.ia.rules/state/requests/FT-126/request.md
 objetivo=Integrar a rota README, verificar documentos reais e exemplos, testar disparos e distribuição.
 issue_id=github:Axiotrel/agents.md#18
@@ -449,11 +449,12 @@ issue_repo=Axiotrel/agents.md
 issue_number=18
 issue_url=https://github.com/Axiotrel/agents.md/issues/18
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.19
 plano=constructor/reports/FT-125.md
-pendencias=Validar a implementação e integrar à release v0.1.19.
+resultado=README exercitado no consumidor, com exemplo executável, badge, links e licença ausente.
+verificacoes=constructor/reports/FT-125.md
 
-FT-130|nome=RCF modular e leitores|tipo=implementacao_codigo|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645
+FT-130|nome=RCF modular e leitores|tipo=implementacao_codigo|escopo=Tecnico|status=concluido|criado_em=20261213.225645
 origem=.ia.rules/state/requests/FT-127/request.md
 objetivo=Integrar índice e módulos a leitores e validação de referências, compatibilidade e rastreabilidade.
 issue_id=github:Axiotrel/agents.md#19
@@ -461,11 +462,12 @@ issue_repo=Axiotrel/agents.md
 issue_number=19
 issue_url=https://github.com/Axiotrel/agents.md/issues/19
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.19
 plano=constructor/reports/FT-125.md
-pendencias=Validar a implementação e integrar à release v0.1.19.
+resultado=Leitor, índice, referências, rastreabilidade e migração verificados na CLI distribuída.
+verificacoes=constructor/reports/FT-125.md
 
-FT-131|nome=Geração documental, pacote e integração multiplataforma|tipo=implementacao_codigo|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645
+FT-131|nome=Geração documental, pacote e integração multiplataforma|tipo=implementacao_codigo|escopo=Tecnico|status=concluido|criado_em=20261213.225645
 origem=.ia.rules/state/requests/FT-128/request.md
 objetivo=Implementar no fluxo existente geração, histórico distinto, ZIP por versão e testes da matriz.
 issue_id=github:Axiotrel/agents.md#20
@@ -473,6 +475,7 @@ issue_repo=Axiotrel/agents.md
 issue_number=20
 issue_url=https://github.com/Axiotrel/agents.md/issues/20
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.19
 plano=constructor/reports/FT-125.md
-pendencias=Validar a implementação e integrar à release v0.1.19.
+resultado=Portal por conteúdo, ZIP exclusivo, origem fixada e targets exercitados em consumidores.
+verificacoes=constructor/reports/FT-125.md

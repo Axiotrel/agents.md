@@ -1,4 +1,4 @@
-FT-129|nome=README no consumidor de teste|tipo=implementacao_codigo|escopo=Tecnico|status=em_andamento|criado_em=20261213.225645
+FT-129|nome=README no consumidor de teste|tipo=implementacao_codigo|escopo=Tecnico|status=concluido|criado_em=20261213.225645
 origem=.ia.rules/state/requests/FT-126/request.md
 objetivo=Integrar a rota README, verificar documentos reais e exemplos, testar disparos e distribuição.
 issue_id=github:Axiotrel/agents.md#18
@@ -6,6 +6,7 @@ issue_repo=Axiotrel/agents.md
 issue_number=18
 issue_url=https://github.com/Axiotrel/agents.md/issues/18
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.19
 plano=constructor/reports/FT-125.md
-pendencias=Validar a implementação e integrar à release v0.1.19.
+resultado=README exercitado no consumidor, com exemplo executável, badge, links e licença ausente.
+verificacoes=constructor/reports/FT-125.md
