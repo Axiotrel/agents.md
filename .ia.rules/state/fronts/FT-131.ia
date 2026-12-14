@@ -9,4 +9,5 @@ issue_state=corrigida
 release=0.1.19
 plano=constructor/reports/FT-125.md
 resultado=Portal por conteúdo, ZIP exclusivo, origem fixada e targets exercitados em consumidores.
+correcao_pos_release=.ia.rules/state/requests/FT-128/adendo-02.md
 verificacoes=constructor/reports/FT-125.md

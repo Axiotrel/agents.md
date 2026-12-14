@@ -12,6 +12,7 @@ const crypto = require("node:crypto");
 const cp = require("node:child_process");
 const { documentPage, inspectRcf, localLink, relativeName } = require("../../../core/runtime/scripts/document-markdown");
 const { createZipFromDirectory } = require("../../../core/runtime/scripts/archive");
+const { documentationArchiveName } = require("../../../core/runtime/scripts/release-trigger-policy");
 const { resolveRepositoryBoundary, assertRepositoryTarget, replaceRepositoryFile } = require("../../../core/runtime/scripts/repository-boundary");
 const CONFIG = "config/documentation.json";
 const CACHE = ".ia.rules/cache/documentation";
@@ -135,7 +136,7 @@ function packageDocumentation(root, version, revision = "HEAD") {
   try {
     const files = path.join(stage, "files");
     for (const [file, bytes] of data.files) replaceRepositoryFile(boundary, path.join(files, file), bytes);
-    const asset = "documentation-v" + version + ".zip";
+    const asset = documentationArchiveName(version);
     const temp = path.join(stage, asset);
     createZipFromDirectory(files, temp);
     const bytes = fs.readFileSync(temp);

@@ -1,6 +1,6 @@
 # Documentação de uma versão
 
-Na página de releases, baixe `documentation-v<VERSÃO>.zip` para consultar a documentação e o contrato daquela versão sem conexão. Os arquivos Markdown conservam seus caminhos. O ZIP do produto continua disponível separadamente. [Releases do Axiotrel](https://github.com/Axiotrel/agents.md/releases)
+Na página de releases, baixe **Documentação (ZIP)** para consultar a documentação e o contrato daquela versão sem conexão. A partir da v0.1.20, o arquivo se chama `documentation-v<VERSÃO>.pkzip` para que atualizadores antigos reconheçam apenas o pacote do produto como instalável. Se o seu descompactador exigir a extensão `.zip`, renomeie o arquivo baixado. Na v0.1.19, ele se chama `documentation-v0.1.19.zip`. [Releases do Axiotrel](https://github.com/Axiotrel/agents.md/releases)
 
 ## Gerar e publicar o portal
 

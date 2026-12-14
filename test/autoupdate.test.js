@@ -381,6 +381,19 @@ async function main() {
 
   const archivePath = path.join(distRoot, `agents-v${JSON.parse(fs.readFileSync(path.join(repositoryRoot, "package.json"), "utf8")).version}.zip`);
   const archiveBody = fs.readFileSync(archivePath);
+  const { resolveRemoteSource } = require("../.ia.rules/core/runtime/scripts/update-agents");
+  const resolveAssets = names => resolveRemoteSource(async () => ({
+    statusCode: 200, body: Buffer.from(JSON.stringify({
+      tag_name: "v0.1.19",
+      assets: names.map(name => ({ name, browser_download_url: "https://example.invalid/" + name })),
+    })),
+  }), repositoryRoot);
+  for (const names of [["documentation-v0.1.19.zip", "agents-v0.1.19.zip"], ["agents-v0.1.19.zip", "documentation-v0.1.19.zip"]]) {
+    assert.equal((await resolveAssets(names)).archiveUrl, "https://example.invalid/agents-v0.1.19.zip");
+  }
+  await assert.rejects(() => resolveAssets(["documentation-v0.1.19.zip"]), /sem ZIP normativo/u);
+  await assert.rejects(() => resolveAssets(["a.zip", "b.zip"]), /múltiplos ZIPs/u);
+  await assert.rejects(() => resolveAssets(["agents-v0.1.19.zip", "agents-v0.1.19.zip"]), /duplicado/u);
   let binaryDownloads = 0;
   const prepared = await prepareReleaseHandoff(repositoryRoot, async (_url, options = {}) => {
     if (options.binary) {

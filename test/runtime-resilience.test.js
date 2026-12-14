@@ -104,7 +104,7 @@ const { Readable } = require("stream");
 const archive = fs.readFileSync(process.env.AGENTS_TEST_RELEASE_ZIP);
 const assetUrl = process.env.AGENTS_TEST_ASSET_URL;
 const latest = Buffer.from(JSON.stringify({
-  assets: [{
+  assets: [{ name: "documentation-" + process.env.AGENTS_TEST_RELEASE_TAG + ".zip", browser_download_url: "https://downloads.example.invalid/documentation.zip" }, {
     browser_download_url: assetUrl,
     digest: \`sha256:\${crypto.createHash("sha256").update(archive).digest("hex")}\`,
     name: path.basename(process.env.AGENTS_TEST_RELEASE_ZIP),
