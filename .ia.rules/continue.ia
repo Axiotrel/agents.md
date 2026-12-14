@@ -482,7 +482,7 @@ resultado=Portal por conteúdo, ZIP exclusivo, origem fixada e targets exercitad
 correcao_pos_release=.ia.rules/state/requests/FT-128/adendo-02.md
 verificacoes=constructor/reports/FT-125.md
 
-FT-132|nome=Supervisor deve descobrir e consultar seletivamente lições operacionais anunciadas pelo provedor|escopo=Tecnico|prioridade=alta|status=em_andamento|inicio=20261214.015513|atualizacao=20261214.015513|tipo=implementacao_normativa
+FT-132|nome=Supervisor deve descobrir e consultar seletivamente lições operacionais anunciadas pelo provedor|escopo=Tecnico|prioridade=alta|status=concluido|inicio=20261214.015513|atualizacao=20261214.015513|tipo=implementacao_normativa
 issue_id=github:jcempro/agents.md#21
 issue_repo=jcempro/agents.md
 issue_number=21
@@ -492,6 +492,7 @@ release=pendente
 origem=.ia.rules/state/requests/FT-132/request.md
 objetivo=Especificar no RCF §25 e na fonte do Supervisor a descoberta e consulta delimitada de lições antes do despacho.
 plano=constructor/reports/FT-132.md
+resultado_norma=Procedimento de descoberta e consulta por modo entregue pela rota do Supervisor.
 resultado_rcf=Especificação do §25.1 em duas cláusulas, com rastreabilidade para a fonte do Supervisor.
 
 FT-133|nome=Aceite da memória seletiva na distribuição|tipo=integracao|escopo=Tecnico|status=pendente
