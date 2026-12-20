@@ -1,0 +1,13 @@
+FT-138|nome=Parada e preparo do despacho no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-20T20:40:34Z
+issue_id=github:Axiotrel/agents.md#24
+issue_repo=Axiotrel/agents.md
+issue_number=24
+issue_url=https://github.com/Axiotrel/agents.md/issues/24
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-139/request.md
+solicitacao=.ia.rules/state/requests/FT-138/request.md
+plano=constructor/reports/FT-138.md
+dependencias=Aceite humano da #24
+objetivo=Especificar no §25 a decisão por job e turno, a conferência prévia e a preservação das intervenções.
+aceite=Validar RCF, mapa e preservação das cláusulas anteriores. Pausar para autorização.

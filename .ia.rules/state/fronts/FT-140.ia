@@ -1,0 +1,13 @@
+FT-140|nome=Casos de aceitação do despacho persistente|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-20T20:42:01Z
+issue_id=github:Axiotrel/agents.md#24
+issue_repo=Axiotrel/agents.md
+issue_number=24
+issue_url=https://github.com/Axiotrel/agents.md/issues/24
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-139/request.md
+solicitacao=.ia.rules/state/requests/FT-138/request.md
+plano=constructor/reports/FT-138.md
+dependencias=FT-139 e nova autorização humana após a Norma
+objetivo=Cobrir os casos positivos e negativos do §25.2 na suíte do produto entregue.
+aceite=Provar parada, evento, intervenção, incerteza e conferência de argumentos sem consultas pagas.
