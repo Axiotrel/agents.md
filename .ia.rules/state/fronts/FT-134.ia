@@ -1,0 +1,6 @@
+FT-134|nome=Herança obrigatória dos mecanismos oficiais no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|criado_em=2026-12-20T03:53:00-03:00|validacao=pendente_desenvolvedor
+origem=.ia.rules/state/requests/FT-134/request.md
+plano=constructor/reports/FT-134.md
+objetivo=Definir no §13.2 como provar a aplicação das regras, diretivas e hooks e impedir substituição sem perder scripts locais.
+aceite=Rastrear requisitos e exceções, validar RCF e mapa e registrar a transição para a Norma.
+resultado=RCF §13.2.1 validado com três cláusulas pendentes de projeção. Evidências no plano.

@@ -508,6 +508,38 @@ plano=constructor/reports/FT-132.md
 resultado=Consulta seletiva, compatibilidade legada e origem do pacote validadas.
 verificacoes=constructor/reports/FT-132.md
 
+FT-134|nome=Herança obrigatória dos mecanismos oficiais no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|criado_em=2026-12-20T03:53:00-03:00|validacao=pendente_desenvolvedor
+origem=.ia.rules/state/requests/FT-134/request.md
+plano=constructor/reports/FT-134.md
+objetivo=Definir no §13.2 como provar a aplicação das regras, diretivas e hooks e impedir substituição sem perder scripts locais.
+aceite=Rastrear requisitos e exceções, validar RCF e mapa e registrar a transição para a Norma.
+resultado=RCF §13.2.1 validado com três cláusulas pendentes de projeção. Evidências no plano.
+
+FT-135|nome=Projeção da obrigatoriedade na Norma distribuída|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|criado_em=2026-12-20T03:53:01-03:00|autorizacao=humana|validacao=pendente_desenvolvedor
+origem=.ia.rules/state/requests/FT-134/request.md
+plano=constructor/reports/FT-134.md
+dependencias=FT-134
+autorizacao_fonte=.ia.rules/state/requests/FT-134/adendo-01.md
+objetivo=Exigir na fonte comum a rota oficial e delimitar extensão, publicação e release em seus cenários.
+aceite=Verificar descoberta, autoridade, perfis, rotas, exceções, custos e equivalência com o RCF.
+resultado=RCF §13.2.1 projetado na entrada, autoridade, papel Final e cenários. Grafo e sete suítes aprovados. Verificações executáveis na FT-136.
+
+FT-136|nome=Verificação de desvio dos mecanismos oficiais|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-20T03:53:02-03:00|autorizacao=humana
+autorizacao_fonte=.ia.rules/state/requests/FT-134/adendo-02.md
+origem=.ia.rules/state/requests/FT-134/request.md
+plano=constructor/reports/FT-134.md
+dependencias=FT-134, FT-135 e nova autorização humana após a Norma
+objetivo=Verificar a cadeia efetiva no consumidor e impedir desvios antes do efeito governado, sem executar código local para inspecioná-lo.
+aceite=Testar delegação, composição, colisão, omissão, concorrência, falha e inaplicabilidade em consumidor.
+
+FT-137|nome=Integração e release patch da governança|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-20T03:53:03-03:00
+origem=.ia.rules/state/requests/FT-134/request.md
+plano=constructor/reports/FT-134.md
+dependencias=FT-136
+autorizacao_fonte=.ia.rules/state/requests/FT-134/adendo-02.md
+objetivo=Integrar e publicar pela rota oficial o incremento de 0.0.1 solicitado sobre a última versão confirmada.
+aceite=Comprovar seleção, pacote, atualização, testes, workflow, tag, anexos remotos, latest e convergência.
+
 FT-138|nome=Parada e preparo do despacho no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|criado_em=2026-12-20T20:40:34Z|validacao=pendente_desenvolvedor
 issue_id=github:Axiotrel/agents.md#24
 issue_repo=Axiotrel/agents.md

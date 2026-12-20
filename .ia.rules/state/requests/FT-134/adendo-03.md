@@ -1,0 +1,1 @@
+Sim, crie os dez chats só para atualizar a governança
