@@ -1,4 +1,4 @@
-FT-141|nome=Integração e entrega da Issue 24|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-20T20:42:02Z|autorizacao=humana
+FT-141|nome=Integração e entrega da Issue 24|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=concluido|criado_em=2026-12-20T20:42:02Z|autorizacao=humana|validacao=pendente_desenvolvedor
 issue_id=github:Axiotrel/agents.md#24
 issue_repo=Axiotrel/agents.md
 issue_number=24
@@ -12,3 +12,4 @@ dependencias=FT-140 e autorização de release vigente
 autorizacao_fonte=.ia.rules/state/requests/FT-138/adendo-02.md
 objetivo=Validar a distribuição, publicar o incremento patch e atualizar este checkout pela rota oficial.
 aceite=Conferir pacote, tag, anexos, latest, fechamento, convergência e instalação.
+resultado=Integração local aprovada para a v0.1.22. Conferência remota e adoção registradas no plano após publicação.
