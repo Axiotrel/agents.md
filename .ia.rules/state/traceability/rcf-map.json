@@ -2695,6 +2695,22 @@
     },
     {
       "artifacts": [
+        "src/.ia.rules/core/authority.md",
+        "src/.ia.rules/roles/final.md",
+        "src/.ia.rules/scenarios/content-publication/scenario.md",
+        "src/.ia.rules/scenarios/release/scenario.md"
+      ],
+      "commit": "",
+      "ft": "FT-134",
+      "id": "11cbd92dac1611a43910a677",
+      "line": 1274,
+      "rcf": "RCF.md",
+      "sentenceSha256": "4c55bdbe89efde4c4db07f0b4e1d8a1851103d7fad17e0604ff350f0b5d648df",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "RCF.md"
       ],
       "commit": "ca476f76241f2a97079bdcbeb134325c2fd8a893",
@@ -2708,6 +2724,22 @@
     },
     {
       "artifacts": [
+        "src/.ia.rules/core/authority.md",
+        "src/.ia.rules/roles/final.md",
+        "src/.ia.rules/scenarios/content-publication/scenario.md",
+        "src/.ia.rules/scenarios/release/scenario.md"
+      ],
+      "commit": "",
+      "ft": "FT-134",
+      "id": "869a1512ee884af5ae0587d1",
+      "line": 1276,
+      "rcf": "RCF.md",
+      "sentenceSha256": "8384cea2c5c44d60f1283ee1699eb9a043b06c0b158047ca99081c9302f30586",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "RCF.md"
       ],
       "commit": "ca476f76241f2a97079bdcbeb134325c2fd8a893",
@@ -2717,6 +2749,21 @@
       "rcf": "RCF.md",
       "sentenceSha256": "c3702280d804d3efcaeb2fbd394fc5f66e6eae6b9e40453773e0ac7f4706be79",
       "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "src/.ia.rules/core/authority.md",
+        "src/.ia.rules/core/runtime/scripts/repo-tools.ts",
+        "test/consumer-verify.test.js"
+      ],
+      "commit": "",
+      "ft": "FT-134",
+      "id": "162fd9b71f0bb83df74dc501",
+      "line": 1278,
+      "rcf": "RCF.md",
+      "sentenceSha256": "00a00eba861aff89515021bf78ce64bcfd2f866ea081a7d7dc37e2bc844b968b",
+      "state": "pending",
       "syncCommit": ""
     },
     {
