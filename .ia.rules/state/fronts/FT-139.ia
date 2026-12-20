@@ -1,4 +1,4 @@
-FT-139|nome=Supervisor — prevenir consultas repetidas e recusas evitáveis no despacho persistente|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-20T20:42:00Z|inicio=20261220.204200|atualizacao=20261220.204200
+FT-139|nome=Supervisor — prevenir consultas repetidas e recusas evitáveis no despacho persistente|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|criado_em=2026-12-20T20:42:00Z|autorizacao=humana|validacao=pendente_desenvolvedor|inicio=20261220.204200|atualizacao=20261220.204200
 issue_id=github:Axiotrel/agents.md#24
 issue_repo=Axiotrel/agents.md
 issue_number=24
@@ -9,5 +9,7 @@ origem=.ia.rules/state/requests/FT-139/request.md
 solicitacao=.ia.rules/state/requests/FT-138/request.md
 plano=constructor/reports/FT-138.md
 dependencias=FT-138 e nova autorização humana após o RCF
+autorizacao_fonte=.ia.rules/state/requests/FT-138/adendo-01.md
 objetivo=Projetar o §25.2 somente na fonte distribuível do Supervisor e sincronizar o mapa após o commit material.
 aceite=Validar rotas, limites, custo e isolamento dos papéis. Pausar antes do código.
+resultado=§25.2 projetado no Supervisor. Distribuição e papéis validados. Sincronizar pelo commit causal e aguardar autorização pós-Norma para FT-140.
