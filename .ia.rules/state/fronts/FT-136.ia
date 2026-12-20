@@ -1,7 +1,8 @@
-FT-136|nome=Verificação de desvio dos mecanismos oficiais|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-20T03:53:02-03:00|autorizacao=humana
+FT-136|nome=Verificação de desvio dos mecanismos oficiais|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=concluido|criado_em=2026-12-20T03:53:02-03:00|autorizacao=humana|validacao=pendente_desenvolvedor
 autorizacao_fonte=.ia.rules/state/requests/FT-134/adendo-02.md
 origem=.ia.rules/state/requests/FT-134/request.md
 plano=constructor/reports/FT-134.md
 dependencias=FT-134, FT-135 e nova autorização humana após a Norma
 objetivo=Verificar a cadeia efetiva no consumidor e impedir desvios antes do efeito governado, sem executar código local para inspecioná-lo.
 aceite=Testar delegação, composição, colisão, omissão, concorrência, falha e inaplicabilidade em consumidor.
+resultado=Verificação estática e guardas dos orquestradores implementadas e validadas em consumidor. npm test passou nas 34 suítes.

@@ -122,6 +122,12 @@ O fluxo cria commits separados para versão e artefato, gera e valida [`dist/`](
 
 Falhas comuns são conclusivas: `BRANCH_RELEASE_INVALIDA`, `WORKTREE_NAO_LIMPO`, `VERSAO_JA_PUBLICADA`, `WORKFLOW_RELEASE_AUSENTE` e `CONVERGENCIA_REMOTA_PENDENTE`. Não use `--force`, rebase destrutivo ou descarte de estado para contorná-las.
 
+### Verificação das entradas do produto
+
+Execute `npm run agent:verify` antes dos efeitos locais e na CI. O verificador compara os comandos gerenciados com a projeção recebida e segue os aliases npm até o orquestrador. Para registrar outras entradas com a mesma finalidade, use `lifecycle.entries` em `.ia.rules/config/agents.local.json`. Por exemplo, `{"lifecycle":{"entries":{"publish":["site:enviar"]}}}` exige que `site:enviar` delegue a publicação inteira, como em `"site:enviar": "npm run publish --"`. Coloque a preparação e a verificação nos hooks oficiais.
+
+O diagnóstico `ROTA_OFICIAL_INVALIDA` identifica a entrada e a obrigação. A inspeção lê os scripts sem executá-los. Ela reconhece delegações npm simples e desvios explícitos em workflows. Uma entrada obrigatória opaca exige delegação verificável. A inspeção estática não comprova os efeitos internos de código arbitrário. Confira a execução dos hooks e a propagação das falhas em ensaio.
+
 ### `publish`: publicação de conteúdo por hooks
 
 `publish` não significa release. O cenário somente se aplica quando o [RCF do repositório](RCF.md) declarar conteúdo de Negócio publicável e existir o hook principal previsto no [cenário de Publicação de Conteúdo](.ia.rules/scenarios/content-publication/scenario.md). Argumentos posteriores a `--` são entregues ao hook sem interpretação material pelo núcleo.

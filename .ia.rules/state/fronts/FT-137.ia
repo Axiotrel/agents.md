@@ -1,4 +1,4 @@
-FT-137|nome=Integração e release patch da governança|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-20T03:53:03-03:00
+FT-137|nome=Integração e release patch da governança|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-20T03:53:03-03:00|autorizacao=humana
 origem=.ia.rules/state/requests/FT-134/request.md
 plano=constructor/reports/FT-134.md
 dependencias=FT-136
