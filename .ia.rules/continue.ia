@@ -569,4 +569,4 @@ dependencias=FT-140 e autorização de release vigente
 autorizacao_fonte=.ia.rules/state/requests/FT-138/adendo-02.md
 objetivo=Validar a distribuição, publicar o incremento patch e atualizar este checkout pela rota oficial.
 aceite=Conferir pacote, tag, anexos, latest, fechamento, convergência e instalação.
-resultado=Integração local aprovada para a v0.1.22. Conferência remota e adoção registradas no plano após publicação.
+resultado=v0.1.22 publicada e conferida na tag df82ae9. Issue encerrada. Adoção 759068b validada pelo check oficial.
