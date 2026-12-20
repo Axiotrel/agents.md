@@ -3,4 +3,4 @@ origem=.ia.rules/state/requests/FT-134/request.md
 plano=constructor/reports/FT-134.md
 objetivo=Definir no §13.2 como provar a aplicação das regras, diretivas e hooks e impedir substituição sem perder scripts locais.
 aceite=Rastrear requisitos e exceções, validar RCF e mapa e registrar a transição para a Norma.
-resultado=RCF §13.2.1 validado com três cláusulas pendentes de projeção. Evidências no plano. FT-135 aguarda nova autorização conforme §13.4.
+resultado=RCF §13.2.1 validado com três cláusulas pendentes de projeção. Evidências no plano.

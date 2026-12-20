@@ -1,6 +1,8 @@
-FT-135|nome=Projeção da obrigatoriedade na Norma distribuída|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-20T03:53:01-03:00
+FT-135|nome=Projeção da obrigatoriedade na Norma distribuída|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|criado_em=2026-12-20T03:53:01-03:00|autorizacao=humana|validacao=pendente_desenvolvedor
 origem=.ia.rules/state/requests/FT-134/request.md
 plano=constructor/reports/FT-134.md
-dependencias=FT-134 e nova autorização humana
+dependencias=FT-134
+autorizacao_fonte=.ia.rules/state/requests/FT-134/adendo-01.md
 objetivo=Exigir na fonte comum a rota oficial e delimitar extensão, publicação e release em seus cenários.
 aceite=Verificar descoberta, autoridade, perfis, rotas, exceções, custos e equivalência com o RCF.
+resultado=RCF §13.2.1 projetado na entrada, autoridade, papel Final e cenários. Grafo e sete suítes aprovados. Verificações executáveis na FT-136.
