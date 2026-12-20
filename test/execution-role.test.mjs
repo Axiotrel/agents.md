@@ -1,3 +1,9 @@
+// Autor: JeanCarloEM.com · https://jeancarloem.com
+// Repositório: https://github.com/Axiotrel/agents.md
+// Licença: MPL-2.0 · https://www.mozilla.org/MPL/2.0/
+// Uso, cópia, modificação e distribuição conforme a MPL-2.0. Fornecido sem garantias.
+// RCF §25 · Seleção e entrega dos papéis operacionais.
+
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -169,6 +175,69 @@ for (const term of ["contrato de ferramentas anunciado", "como hipótese", "capa
   assert.ok(supervisorRules.includes(term), "Orientação ausente na entrega: " + term);
 }
 const handoffRule = supervisorRules.split("**N7C.**")[0];
+// §25.2 é uma instrução ao Supervisor. Verificamos o texto distribuído,
+// inclusive se uma segunda orientação contradiz a obrigação original.
+const dispatchCases = [
+  ["preparo", /Antes do despacho e de cada operação, confira .*formatos, limites e combinações permitidas/u, "depois do envio"],
+  ["recusa evitável", /Corrija argumentos inválidos antes de enviar.*registre o impedimento e pare/u, "envie para experimentar"],
+  ["chave estável", /obtenha uma do provedor para cada novo pedido.*Não improvise UUID.*só a reutilize em repetição idêntica autorizada/u, "invente um UUID"],
+  ["legado", /Sem esse recurso, siga o contrato legado anunciado/u, "exija o recurso"],
+  ["repasse pendente", /repasse estiver incompleto, reconcilie o mesmo job por `local_status` autorizado uma única vez no turno/u, "consulte até concluir"],
+  ["já reconciliado", /checkpoint job_id, turno, motivo e resultado\. Se já reconciliou, use esse registro/u, "consulte de novo"],
+  ["impedimento", /Persistindo a lacuna, informe o impedimento e pare sem aceitar o repasse/u, "aceite o repasse incompleto"],
+  ["espera", /mecanismo local por evento\. Não use IA paga para sondar nem exija consulta paga para retomar/u, "acompanhe por IA paga"],
+  ["sem fato novo", /mudança de turno, QUEUED ou RUNNING não autorizam nova consulta/u, "consulte na troca de turno"],
+  ["intervenção", /Só volte a consultar o estado se faltar evidência .*pedido humano explícito de estado, tratar evento novo pertinente ou verificar efeito incerto de nova ação autorizada/u, "consulte por rotina"],
+  ["efeito incerto", /verifique no máximo uma vez por ocorrência e pare se persistir a dúvida\. Não repita a ação/u, "repita a ação"],
+  ["pausa", /Parada e pausa humanas prevalecem\. Promoção e conclusão não renovam consentimento nem autorizam retomada automática/u, "retome na promoção"],
+  ["terminal", /Trate cada terminal autorizado uma vez, sem sondagem prévia ou repetição por evento duplicado/u, "repita a cada evento"],
+];
+const workerRules = loadExecutionRole(worker, root).rules;
+// "Não repita a ação" é uma proteção. Procure a ordem afirmativa no início da frase.
+const instructions = handoffRule.toLowerCase().split(/(?:[.!?]\s+|\n+)/u);
+for (const [scenario, obligation, violation] of dispatchCases) {
+  assert.match(handoffRule, obligation, scenario);
+  assert.ok(!instructions.some(line => line.startsWith(violation.toLowerCase())), scenario);
+  for (const rule of workerRules) assert.doesNotMatch(rule, obligation, scenario);
+}
+assert.match(handoffRule, /tamanho de `reason` conforme Q8S e o limite anunciado/u);
+assert.match(supervisorRules, /Notas ≤3 ou ≥8 exigem reason verificável até 360 caracteres/u);
+
+// Contrato de ensaio do anfitrião. A chave é distinta do job e a consulta
+// de preparo é separada da memória. Recusas não devem chegar ao transporte.
+const queueKey = "00000000-0000-4000-8000-000000000024";
+const prepared = JSON.parse(handoffRule.match(/\x60(\{"prepare_queue_id":true\})\x60/u)[1]);
+const sent = [];
+const queueHost = {
+  ownsJob: host.ownsJob,
+  /** Concede somente os argumentos anunciados pela fixture e registra efeitos. */
+  authorize({name, args}) {
+    if (name === "local_monitor" && args.prepare_queue_id === true && Object.keys(args).length === 1)
+      return () => { sent.push(name); return queueKey; };
+    if (name === "local_analyze" && args.queue?.id === queueKey)
+      return () => { sent.push(name); return {status:"QUEUED", job_id:jobId}; };
+    if (name === "local_result")
+      return () => { sent.push(name); return receipt; };
+    if (name === "local_review" && args.reason?.length > 0 && args.reason.length <= 360)
+      return () => { sent.push(name); return true; };
+  },
+};
+/** Envia uma operação autorizada à fixture pela mesma interface distribuída. */
+const invokeQueue = (name, args) => operations.invokeOperation(sup, root, queueHost, name, args);
+assert.throws(() => invokeQueue("local_monitor", {...prepared, memory_mode:"write"}), /não autorizada/u);
+const key = invokeQueue("local_monitor", prepared);
+assert.throws(() => invokeQueue("local_analyze", {...request, queue:{id:"uuid-inválido"}}), /não autorizada/u);
+const queued = invokeQueue("local_analyze", {...request, queue:{id:key}});
+assert.deepEqual(queued, {status:"QUEUED", job_id:jobId});
+assert.deepEqual(sent, ["local_monitor","local_analyze"]);
+// Um terminal autorizado permite obter o resultado diretamente, sem local_status.
+assert.equal(invokeQueue("local_result", {job_id:queued.job_id}), receipt);
+const review = {job_id:jobId, reviewer_thread_id:threadId, reviewer_repo_path:root, score:8,
+  expected_revision:receipt.revision, review_complete:true, receipt_id:"exemplo", receipt_token:"teste"};
+assert.throws(() => invokeQueue("local_review", {...review, reason:"a".repeat(361)}), /não autorizada/u);
+assert.equal(invokeQueue("local_review", {...review, reason:"a".repeat(360)}), true);
+assert.deepEqual(sent, ["local_monitor","local_analyze","local_result","local_review"]);
+
 for (const term of ["handoff.final_message", "mesmo job_id, raiz, conversa e turno", "monitor_url",
   "monitor_index_url", "Retomada anterior", "ação, resultado comprovado, estado e saldo", "primeiro repasse sem retomada",
   "Novo repasse", "objetivo global, objetivo imediato, ação delegada", "pendências da unidade e até a conclusão definitiva",

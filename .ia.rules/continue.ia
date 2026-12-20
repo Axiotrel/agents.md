@@ -537,9 +537,9 @@ dependencias=FT-138 e nova autorização humana após o RCF
 autorizacao_fonte=.ia.rules/state/requests/FT-138/adendo-01.md
 objetivo=Projetar o §25.2 somente na fonte distribuível do Supervisor e sincronizar o mapa após o commit material.
 aceite=Validar rotas, limites, custo e isolamento dos papéis. Pausar antes do código.
-resultado=§25.2 projetado no Supervisor. Distribuição e papéis validados. Sincronizar pelo commit causal e aguardar autorização pós-Norma para FT-140.
+resultado=§25.2 projetado no Supervisor. Distribuição e papéis validados. Sincronização 888e550 e autorização pós-Norma registradas.
 
-FT-140|nome=Casos de aceitação do despacho persistente|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-20T20:42:01Z
+FT-140|nome=Casos de aceitação do despacho persistente|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=concluido|criado_em=2026-12-20T20:42:01Z|autorizacao=humana|validacao=pendente_desenvolvedor
 issue_id=github:Axiotrel/agents.md#24
 issue_repo=Axiotrel/agents.md
 issue_number=24
@@ -550,10 +550,12 @@ origem=.ia.rules/state/requests/FT-139/request.md
 solicitacao=.ia.rules/state/requests/FT-138/request.md
 plano=constructor/reports/FT-138.md
 dependencias=FT-139 e nova autorização humana após a Norma
+autorizacao_fonte=.ia.rules/state/requests/FT-138/adendo-02.md
 objetivo=Cobrir os casos positivos e negativos do §25.2 na suíte do produto entregue.
 aceite=Provar parada, evento, intervenção, incerteza e conferência de argumentos sem consultas pagas.
+resultado=Contrato entregue e transporte de ensaio validados. Passaram as 34 suítes de npm test.
 
-FT-141|nome=Integração e entrega da Issue 24|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-20T20:42:02Z
+FT-141|nome=Integração e entrega da Issue 24|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-20T20:42:02Z|autorizacao=humana
 issue_id=github:Axiotrel/agents.md#24
 issue_repo=Axiotrel/agents.md
 issue_number=24
@@ -564,5 +566,6 @@ origem=.ia.rules/state/requests/FT-139/request.md
 solicitacao=.ia.rules/state/requests/FT-138/request.md
 plano=constructor/reports/FT-138.md
 dependencias=FT-140 e autorização de release vigente
+autorizacao_fonte=.ia.rules/state/requests/FT-138/adendo-02.md
 objetivo=Validar a distribuição, publicar o incremento patch e atualizar este checkout pela rota oficial.
 aceite=Conferir pacote, tag, anexos, latest, fechamento, convergência e instalação.
