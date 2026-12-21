@@ -46,6 +46,8 @@ jobs:
           if ! git diff --quiet -- .ia.rules/continue.ia; then
             git add .ia.rules/continue.ia
             while IFS= read -r record; do
+              # O estado canônico também aceita CRLF. Remova apenas o CR terminal.
+              record="${record%$'\r'}"
               [[ "$record" =~ ^\.ia\.rules/state/requests/FT-[0-9]+/request\.md$ ]] || exit 1
               git add -f -- "$record"
             done < <(git diff --cached --unified=0 -- .ia.rules/continue.ia | sed -n 's/^+origem=//p')

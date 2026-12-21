@@ -1,10 +1,10 @@
-FT-147|nome=Protótipo de referência e testes|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:44-03:00|autorizacao=humana
+FT-147|nome=Protótipo de referência e testes|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T00:31:44-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#22
 issue_repo=Axiotrel/governance
 issue_number=22
 issue_url=https://github.com/Axiotrel/governance/issues/22
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.24
 origem=.ia.rules/state/requests/FT-143/request.md
 autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
 plano=constructor/reports/FT-142.md
@@ -12,3 +12,4 @@ dependencias=FT-145
 objetivo=Validar interação responsiva e distribuição da rota sem impor editor.
 aceite=Critérios da issue #22 nesta fase, com evidências no plano.
 autorizacao_codigo=humana
+resultado=Implementação e aceite concluídos. As 35 suítes passaram. Evidências na FT-142.

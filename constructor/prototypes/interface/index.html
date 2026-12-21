@@ -1,0 +1,105 @@
+<!doctype html>
+<!-- JeanCarloEM.com · https://jeancarloem.com · https://github.com/Axiotrel/governance
+MPL-2.0 · https://www.mozilla.org/MPL/2.0/ · Uso e distribuição nos termos da licença, sem garantias. RCF §28.1. -->
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Envios · Revisão da entrega</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#f5f5ef;--paper:#fff;--ink:#182f30;--muted:#506564;--line:#d1dcd8;--accent:#006554;--soft:#e0f5ea;--bad:#a82e22;--focus:#6551cf}
+:root.dark{color-scheme:dark;--bg:#101b1c;--paper:#192a2c;--ink:#f3f8f6;--muted:#b5c9c7;--line:#405854;--accent:#87eed1;--soft:#203e37;--bad:#ffac99;--focus:#c5b7ff}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+header,main{max-width:66rem;margin:auto;padding:1.25rem clamp(1rem,4vw,3rem)}
+header,.row,.brand,button{display:flex;align-items:center;gap:.75rem}
+header,.row{justify-content:space-between;flex-wrap:wrap}
+.brand{font-weight:780;letter-spacing:-.04em;font-size:1.3rem}
+svg{height:1.6rem;width:1.6rem;flex-shrink:0}
+button,input{font:inherit;min-height:2.875rem;padding:.6rem 1rem;border-radius:.65rem;background:var(--paper);border:1px solid var(--muted);color:inherit}
+button{font-weight:650;cursor:pointer;justify-content:center}
+button:hover,button:focus-visible{background:var(--soft)}
+:focus-visible{outline:.2rem solid var(--focus);outline-offset:.2rem}
+button:disabled{cursor:wait}
+.primary,.primary:hover{color:var(--paper);background:var(--accent);border-color:var(--accent);width:100%}
+.primary:hover{filter:brightness(1.13)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.9rem,5vw,3.35rem);line-height:1.1;letter-spacing:-.055em;margin:.7rem 0 1rem}
+h2{font-size:1.2rem;letter-spacing:-.02em}
+p,small{color:var(--muted)}
+.kicker{color:var(--accent);font-size:.8rem;font-weight:750;text-transform:uppercase;letter-spacing:.13em}
+.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.25rem;margin:2rem 0}
+section,form{background:var(--paper);border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1rem,3vw,2rem);min-width:0}
+ul{padding:0;margin:1rem 0 0;list-style:none}
+li{display:flex;align-items:center;gap:1rem;border-top:1px solid var(--line);padding:1.15rem 0;overflow-wrap:anywhere}
+li:last-child{padding-bottom:0}
+li span,.tag{background:var(--soft);color:var(--accent);font-weight:700;border-radius:.55rem;font-size:.8rem;padding:.4rem .65rem}
+li span{min-width:3.25rem;text-align:center}
+small{display:block;font-size:.9rem}
+label{display:block;margin:1.2rem 0 .4rem;font-weight:600}
+input{width:100%;margin-bottom:.35rem}
+#hint{margin-top:1rem;background:var(--soft);padding:.75rem;border-radius:.6rem;color:var(--ink)}
+#status{margin:1rem 0;color:var(--accent);font-weight:600}
+#status.error{color:var(--bad)}
+footer{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:46rem){.grid{grid-template-columns:1fr}header,main{padding-block:1rem}.brand{font-size:1.1rem}li{gap:.7rem}}
+</style>
+<header>
+ <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.6"><path d="M3 9 16 2l13 7-13 7zM3 16l13 7 13-7M3 23l13 7 13-7"/></svg>Envios</div>
+ <button id="theme" aria-pressed="false">Tema escuro</button>
+</header>
+<main>
+ <div class="kicker">Protótipo &nbsp; / &nbsp; Revisão</div>
+ <h1>Confira a entrega</h1>
+ <p>Revise os arquivos e escolha um nome para esta simulação. Nenhum dado será enviado.</p>
+ <div class="grid">
+  <section aria-labelledby="files"><div class="row"><h2 id="files">Arquivos selecionados</h2><span class="tag">3 itens</span></div>
+  <ul>
+   <li><span>ZIP</span><div><strong>Aplicativo</strong><small>produto-v2.1.0.zip · 8 MB</small></div></li>
+   <li><span>PDF</span><div><strong>Manual de instalação</strong><small>manual.pdf · 610 KB</small></div></li>
+   <li><span>TXT</span><div><strong>Notas da versão</strong><small>notas.txt · 4 KB</small></div></li>
+  </ul></section>
+  <form id="review" novalidate>
+   <div class="row"><h2>Identificação</h2><button type="button" id="help" aria-expanded="false" aria-controls="hint">Ajuda</button></div>
+   <p id="hint" hidden>Escolha um nome que a equipe reconheça, como “Revisão de março”. Pressione Escape para fechar.</p>
+   <label for="title">Nome da entrega</label><input id="title" required maxlength="60" autocomplete="off" aria-describedby="guide status">
+   <small id="guide">Obrigatório, até 60 caracteres.</small>
+   <p id="status" role="status" aria-live="polite">A primeira tentativa simula uma falha.</p>
+   <button class="primary" id="submit">Simular envio</button>
+  </form>
+ </div>
+ <footer><small>Dados fictícios · Fluxo de referência 01</small><button id="reset">Reiniciar simulação</button></footer>
+</main>
+<script>
+const form=document.querySelector("form"), field=document.querySelector("input"), message=document.querySelector("#status");
+const send=document.querySelector("#submit"), reset=document.querySelector("#reset"), help=document.querySelector("#help"), hint=document.querySelector("#hint"), theme=document.querySelector("#theme");
+let attempts=0, pending=false, done=false;
+/** Mantém o botão de ajuda sincronizado com o painel sem deslocar o foco ao abrir. */
+function showHelp(open){hint.hidden=!open;help.setAttribute("aria-expanded",String(open))}
+help.onclick=()=>showHelp(hint.hidden);
+document.onkeydown=e=>{if(e.key==="Escape"&&!hint.hidden){showHelp(false);help.focus()}};
+theme.onclick=()=>theme.setAttribute("aria-pressed",String(document.documentElement.classList.toggle("dark")));
+/** Comunica a mudança com texto e região viva, inclusive quando a ação mantém foco. */
+function report(text,error=false){message.textContent=text;message.classList.toggle("error",error)}
+field.oninput=()=>field.removeAttribute("aria-invalid");
+form.onsubmit=e=>{
+ e.preventDefault();
+ if(pending||done)return;
+ if(!field.value.trim()){field.setAttribute("aria-invalid","true");report("Informe o nome da entrega.",true);field.focus();return}
+ pending=true;field.readOnly=true;reset.disabled=true;send.setAttribute("aria-disabled","true");
+ report("Verificando os arquivos…");
+ setTimeout(()=>{
+  pending=false;reset.disabled=false;done=++attempts>1;
+  field.readOnly=done;
+  if(done){report("Simulação concluída. Os três arquivos foram conferidos.");send.textContent="Concluído";return}
+  send.removeAttribute("aria-disabled");send.textContent="Tentar novamente";
+  report("Conexão interrompida. O nome foi preservado. Tente novamente.",true);
+ },650)
+};
+reset.onclick=()=>{
+ if(pending)return;
+ done=false;attempts=0;form.reset();showHelp(false);field.readOnly=false;
+ field.removeAttribute("aria-invalid");send.removeAttribute("aria-disabled");send.textContent="Simular envio";
+ report("A primeira tentativa simula uma falha.");field.focus()
+};
+</script>
+</html>

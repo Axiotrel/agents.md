@@ -74,7 +74,12 @@ function main() {
     assert.ok(discovery.edges.some((edge) => edge.to === id && edge.mode === "passive" && edge.condition !== "always"));
     assert.equal(hash(path.join(root, "dist", node.path)), hash(path.join(root, "src", node.path)));
   }
-  assert.equal(index.paths.length - editingPaths.length - consumerPaths.length, 45);
+  const ui = discovery.nodes.find(node => node.id === "scenario.interface-design");
+  assert.deepEqual(ui.triggers, ["UX/UI design", "interface prototyping", "interface implementation", "interface usability evaluation"]);
+  assert.deepEqual(index.paths.filter(p => p.nodes.includes(ui.id)).map(p => p.nodes), [["core.agents", ui.id]]);
+  assert.ok(discovery.edges.some(edge => edge.to === ui.id && edge.mode === "passive" && edge.condition !== "always"));
+  assert.equal(hash(path.join(root, "dist", ui.path)), hash(path.join(root, "src", ui.path)));
+  assert.equal(index.paths.length - editingPaths.length - consumerPaths.length - 1, 45);
   assert.deepEqual(editingPaths.map(({ id, nodes }) => [id, nodes]), [
     ["path-046", ["core.agents", "scenario.normative-editing"]],
   ]);

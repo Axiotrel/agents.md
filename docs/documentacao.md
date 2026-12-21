@@ -1,6 +1,27 @@
 # Documentação de uma versão
 
-Na página de releases, baixe **Documentação (ZIP)** para consultar a documentação e o contrato daquela versão sem conexão. A partir da v0.1.20, o arquivo se chama `documentation-v<VERSÃO>.pkzip` para que atualizadores antigos reconheçam apenas o pacote do produto como instalável. Se o seu descompactador exigir a extensão `.zip`, renomeie o arquivo baixado. Na v0.1.19, ele se chama `documentation-v0.1.19.zip`. [Releases do Axiotrel](https://github.com/Axiotrel/agents.md/releases)
+Na página de releases, baixe **Documentação (ZIP)** para consultar a documentação e o contrato daquela versão sem conexão. A partir da v0.1.20, o arquivo se chama `documentation-v<VERSÃO>.pkzip` para que atualizadores antigos reconheçam apenas o pacote do produto como instalável. Se o seu descompactador exigir a extensão `.zip`, renomeie o arquivo baixado. Na v0.1.19, ele se chama `documentation-v0.1.19.zip`. [Releases do Axiotrel](https://github.com/Axiotrel/governance/releases)
+
+## Publicar o pacote de um produto
+
+Em `package.json`, preserve os demais campos de `agentsGovernance` e acrescente uma seleção explícita como esta dentro desse objeto.
+
+```json
+{
+  "release": {
+    "assets": [
+      { "source": "out/app.zip", "name": "aplicativo-v{version}.zip" },
+      { "source": "out/manual.pdf", "name": "manual.pdf" }
+    ]
+  }
+}
+```
+
+1. Gere o pacote e eventuais anexos pelo build do produto. Use caminhos relativos, sem componentes ocultos ou externos. Liste somente arquivos públicos. O primeiro item é o pacote principal. O orquestrador acrescenta notas e documentação. Nomes de destino devem ser distintos, inclusive quando comparados sem distinguir caixa.
+2. Com as fontes documentais e o RCF versionados, rode `npm run release -- 2.1.0 --dry-run`. Confira o perfil, a seleção, o workflow e o estado do Git. O ensaio lê as entradas locais, sem publicar ou executar os hooks.
+3. Com o Git limpo na branch de desenvolvimento, rode `npm run release -- 2.1.0`. O mecanismo chama os hooks de preparo e verificação e registra os arquivos em `dist/releases/v2.1.0/`. O envio ocorre após validação local. O manifesto `release.json` desse diretório registra a revisão e os nomes, tamanhos e hashes. O arquivo da Norma é exclusivo do construtor.
+4. No workflow do produto, conserve a cadeia oficial de gatilho, `agent:release`, publicação e hook `published`. Use o campo `assets` do manifesto como lista de anexos, cada um relativo ao diretório da versão. O manifesto é controle interno. Publique os anexos no commit do gatilho. Para a confirmação remota use GitHub CLI com suporte a digest SHA-256.
+5. Em falha de preparo, corrija a causa e repita a mesma versão. A retomada confere a seleção e preserva a entrega materializada. Se a tag já estiver publicada, confira o workflow e os anexos existentes antes de qualquer nova operação. Uma divergência exige investigação e nunca justifica apagar a tag ou sobrescrever os arquivos.
 
 ## Gerar e publicar o portal
 

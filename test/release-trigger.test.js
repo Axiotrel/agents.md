@@ -24,6 +24,7 @@ assert.throws(() => assertPreflight({
   branch: "dev", dirty: [" M src/runtime.ts"], expectedBranch: "dev", localTag: false, workflow: true,
 }), /WORKTREE_NAO_LIMPO: M src\/runtime\.ts/u);
 
+require("./product-release.test");
 process.stdout.write("RELEASE_TRIGGER_POLICY_OK\n");
 
 const { assertReleaseAssets } = require("../.ia.rules/core/runtime/scripts/release-trigger-policy");
