@@ -610,3 +610,89 @@ origem=.ia.rules/state/requests/FT-142/request.md
 plano=constructor/reports/FT-142.md
 objetivo=Reconciliar upstream, coordenar as issues 22 e 23 e publicar o patch após validação.
 aceite=Provar distribuição, anexos, adoção e encaminhamento isolado aos consumidores.
+
+FT-143|nome=UX e prototipação no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:40-03:00|autorizacao=humana
+issue_id=github:Axiotrel/governance#22
+issue_repo=Axiotrel/governance
+issue_number=22
+issue_url=https://github.com/Axiotrel/governance/issues/22
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-143/request.md
+autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
+plano=constructor/reports/FT-142.md
+dependencias=FT-142
+objetivo=Especificar roteamento, ferramenta, organização, interação, paridade e acessibilidade.
+aceite=Critérios da issue #22 nesta fase, com evidências no plano.
+
+FT-144|nome=Entrega por perfil no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:41-03:00|autorizacao=humana
+issue_id=github:Axiotrel/governance#23
+issue_repo=Axiotrel/governance
+issue_number=23
+issue_url=https://github.com/Axiotrel/governance/issues/23
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-144/request.md
+autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
+plano=constructor/reports/FT-142.md
+dependencias=FT-142
+objetivo=Fixar pré-condições e prova de entrega e retomada sem dependência da fonte da Norma.
+aceite=Critérios da issue #23 nesta fase, com evidências no plano.
+
+FT-145|nome=Cenário de UX e prototipação|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T00:31:42-03:00|autorizacao=humana
+issue_id=github:Axiotrel/governance#22
+issue_repo=Axiotrel/governance
+issue_number=22
+issue_url=https://github.com/Axiotrel/governance/issues/22
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-143/request.md
+autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
+plano=constructor/reports/FT-142.md
+dependencias=FT-143
+objetivo=Projetar o contrato na rota sob demanda e conferir a descoberta.
+aceite=Critérios da issue #22 nesta fase, com evidências no plano.
+
+FT-146|nome=Release por perfil na Norma|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T00:31:43-03:00|autorizacao=humana
+issue_id=github:Axiotrel/governance#23
+issue_repo=Axiotrel/governance
+issue_number=23
+issue_url=https://github.com/Axiotrel/governance/issues/23
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-144/request.md
+autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
+plano=constructor/reports/FT-142.md
+dependencias=FT-144
+objetivo=Documentar seleção, caminhos, hooks, hashes e recuperação.
+aceite=Critérios da issue #23 nesta fase, com evidências no plano.
+
+FT-147|nome=Protótipo de referência e testes|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T00:31:44-03:00|autorizacao=humana
+issue_id=github:Axiotrel/governance#22
+issue_repo=Axiotrel/governance
+issue_number=22
+issue_url=https://github.com/Axiotrel/governance/issues/22
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-143/request.md
+autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
+plano=constructor/reports/FT-142.md
+dependencias=FT-145
+objetivo=Validar interação responsiva e distribuição da rota sem impor editor.
+aceite=Critérios da issue #22 nesta fase, com evidências no plano.
+autorizacao_codigo=humana
+
+FT-148|nome=Montagem e verificação por perfil|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T00:31:45-03:00|autorizacao=humana
+issue_id=github:Axiotrel/governance#23
+issue_repo=Axiotrel/governance
+issue_number=23
+issue_url=https://github.com/Axiotrel/governance/issues/23
+issue_state=aprovada
+release=pendente
+origem=.ia.rules/state/requests/FT-144/request.md
+autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
+plano=constructor/reports/FT-142.md
+dependencias=FT-146
+objetivo=Cobrir perfis, ensaio sem efeitos, seleção, retomada e falhas em testes.
+aceite=Critérios da issue #23 nesta fase, com evidências no plano.
+autorizacao_codigo=humana
