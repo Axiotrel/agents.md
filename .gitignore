@@ -271,6 +271,9 @@ agents-governance-backups/
 !/.ia.rules/state/requests/FT-111/adendo-01.md
 !/.ia.rules/state/requests/FT-111/adendo-02.md
 !/.ia.rules/state/requests/FT-111/.gitattributes
+!/.ia.rules/state/requests/FT-149/
+!/.ia.rules/state/requests/FT-149/request.md
+!/.ia.rules/state/requests/FT-149/01.md
 
 # Superfícies e detalhes por FT, sem abrir o restante do estado local.
 !/.ia.rules/state/surfaces.json

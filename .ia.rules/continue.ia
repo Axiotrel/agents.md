@@ -704,3 +704,35 @@ objetivo=Cobrir perfis, ensaio sem efeitos, seleção, retomada e falhas em test
 aceite=Critérios da issue #23 nesta fase, com evidências no plano.
 autorizacao_codigo=humana
 resultado=Implementação e aceite concluídos. As 35 suítes passaram. Evidências na FT-142.
+
+FT-149|nome=Contrato de montagem diferida|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T01:34:20-03:00|autorizacao=humana
+origem=.ia.rules/state/requests/FT-149/request.md
+adendo=.ia.rules/state/requests/FT-149/01.md
+plano=constructor/reports/FT-149.md
+dependencias=FT-148
+objetivo=Especificar a extensão no RCF §28.2 e preservar os dois perfis da FT-144.
+aceite=Rastreabilidade, ensaio, montagem, confirmação e atualização definidos.
+
+FT-150|nome=Norma de release com montagem diferida|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T01:34:21-03:00|autorizacao=condicionada
+origem=.ia.rules/state/requests/FT-149/request.md
+adendo=.ia.rules/state/requests/FT-149/01.md
+plano=constructor/reports/FT-149.md
+dependencias=FT-149
+objetivo=Definir a composição local e em CI na fonte distribuível.
+aceite=Rotas e controles compatíveis com a FT-146, grafo validado e assinatura causal.
+
+FT-151|nome=Orquestração de entrega diferida|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T01:34:22-03:00|autorizacao=condicionada
+origem=.ia.rules/state/requests/FT-149/request.md
+adendo=.ia.rules/state/requests/FT-149/01.md
+plano=constructor/reports/FT-149.md
+dependencias=FT-150
+objetivo=Implementar a composição e a preservação pelo atualizador.
+aceite=Testes de projeção, montagem, CI, integridade, retomada e atualização sem regressão da FT-148.
+
+FT-152|nome=Integração e entrega do patch|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T01:34:23-03:00|autorizacao=condicionada
+origem=.ia.rules/state/requests/FT-149/request.md
+adendo=.ia.rules/state/requests/FT-149/01.md
+plano=constructor/reports/FT-149.md
+dependencias=FT-151
+objetivo=Validar fonte e distribuição, publicar somente com alteração do produto e encaminhar atualizações.
+aceite=Evidência de testes, patch, SHA, tag, anexos, recibos e bloqueios por raiz.
