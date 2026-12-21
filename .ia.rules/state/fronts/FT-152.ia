@@ -1,7 +1,8 @@
-FT-152|nome=Integração e entrega do patch|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T01:34:23-03:00|autorizacao=condicionada
+FT-152|nome=Integração e entrega do patch|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T01:34:23-03:00|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-149/02.md
 origem=.ia.rules/state/requests/FT-149/request.md
 adendo=.ia.rules/state/requests/FT-149/01.md
 plano=constructor/reports/FT-149.md
 dependencias=FT-151
 objetivo=Validar fonte e distribuição, publicar somente com alteração do produto e encaminhar atualizações.
 aceite=Evidência de testes, patch, SHA, tag, anexos, recibos e bloqueios por raiz.
+resultado=v0.1.25 publicada, confirmada e adotada em c4103fa. Dez despachos únicos. Recibos em .ia.rules/cache/FT-152-receipts.json.
