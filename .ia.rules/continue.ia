@@ -605,11 +605,13 @@ objetivo=Validar a distribuição, publicar o incremento patch e atualizar este 
 aceite=Conferir pacote, tag, anexos, latest, fechamento, convergência e instalação.
 resultado=v0.1.22 publicada e conferida na tag df82ae9. Issue encerrada. Adoção 759068b validada pelo check oficial.
 
-FT-142|nome=Integração das issues e entrega 0.1.24|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:29:00-03:00|autorizacao=humana
+FT-142|nome=Integração das issues e entrega 0.1.24|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T00:29:00-03:00|autorizacao=humana
 origem=.ia.rules/state/requests/FT-142/request.md
 plano=constructor/reports/FT-142.md
 objetivo=Reconciliar upstream, coordenar as issues 22 e 23 e publicar o patch após validação.
 aceite=Provar distribuição, anexos, adoção e encaminhamento isolado aos consumidores.
+resultado=v0.1.24 publicada e validada. Issues 22 e 23 concluídas. Adoção local 2e769b7. Dez chats de atualização acionados.
+verificacoes=constructor/reports/FT-142.md
 
 FT-143|nome=UX e prototipação no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T00:31:40-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#22
