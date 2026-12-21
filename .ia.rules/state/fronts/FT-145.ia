@@ -1,9 +1,9 @@
-FT-145|nome=Cenário de UX e prototipação|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T00:31:42-03:00|autorizacao=humana
+FT-145|nome=Cenário de UX e prototipação|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:42-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#22
 issue_repo=Axiotrel/governance
 issue_number=22
 issue_url=https://github.com/Axiotrel/governance/issues/22
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 origem=.ia.rules/state/requests/FT-143/request.md
 autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md

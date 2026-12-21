@@ -611,12 +611,12 @@ plano=constructor/reports/FT-142.md
 objetivo=Reconciliar upstream, coordenar as issues 22 e 23 e publicar o patch após validação.
 aceite=Provar distribuição, anexos, adoção e encaminhamento isolado aos consumidores.
 
-FT-143|nome=UX e prototipação no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:40-03:00|autorizacao=humana
+FT-143|nome=UX e prototipação no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T00:31:40-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#22
 issue_repo=Axiotrel/governance
 issue_number=22
 issue_url=https://github.com/Axiotrel/governance/issues/22
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 origem=.ia.rules/state/requests/FT-143/request.md
 autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
@@ -624,13 +624,14 @@ plano=constructor/reports/FT-142.md
 dependencias=FT-142
 objetivo=Especificar roteamento, ferramenta, organização, interação, paridade e acessibilidade.
 aceite=Critérios da issue #22 nesta fase, com evidências no plano.
+resultado=RCF §28 validado, critérios e pendências mapeados no plano da FT-142.
 
-FT-144|nome=Entrega por perfil no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:41-03:00|autorizacao=humana
+FT-144|nome=Entrega por perfil no RCF|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T00:31:41-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#23
 issue_repo=Axiotrel/governance
 issue_number=23
 issue_url=https://github.com/Axiotrel/governance/issues/23
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 origem=.ia.rules/state/requests/FT-144/request.md
 autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
@@ -638,13 +639,14 @@ plano=constructor/reports/FT-142.md
 dependencias=FT-142
 objetivo=Fixar pré-condições e prova de entrega e retomada sem dependência da fonte da Norma.
 aceite=Critérios da issue #23 nesta fase, com evidências no plano.
+resultado=RCF §28 validado, critérios e pendências mapeados no plano da FT-142.
 
-FT-145|nome=Cenário de UX e prototipação|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T00:31:42-03:00|autorizacao=humana
+FT-145|nome=Cenário de UX e prototipação|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:42-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#22
 issue_repo=Axiotrel/governance
 issue_number=22
 issue_url=https://github.com/Axiotrel/governance/issues/22
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 origem=.ia.rules/state/requests/FT-143/request.md
 autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
@@ -653,12 +655,12 @@ dependencias=FT-143
 objetivo=Projetar o contrato na rota sob demanda e conferir a descoberta.
 aceite=Critérios da issue #22 nesta fase, com evidências no plano.
 
-FT-146|nome=Release por perfil na Norma|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T00:31:43-03:00|autorizacao=humana
+FT-146|nome=Release por perfil na Norma|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:43-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#23
 issue_repo=Axiotrel/governance
 issue_number=23
 issue_url=https://github.com/Axiotrel/governance/issues/23
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 origem=.ia.rules/state/requests/FT-144/request.md
 autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
@@ -672,7 +674,7 @@ issue_id=github:Axiotrel/governance#22
 issue_repo=Axiotrel/governance
 issue_number=22
 issue_url=https://github.com/Axiotrel/governance/issues/22
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 origem=.ia.rules/state/requests/FT-143/request.md
 autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
@@ -687,7 +689,7 @@ issue_id=github:Axiotrel/governance#23
 issue_repo=Axiotrel/governance
 issue_number=23
 issue_url=https://github.com/Axiotrel/governance/issues/23
-issue_state=aprovada
+issue_state=em_desenvolvimento
 release=pendente
 origem=.ia.rules/state/requests/FT-144/request.md
 autorizacao_fonte=.ia.rules/state/requests/FT-142/request.md
