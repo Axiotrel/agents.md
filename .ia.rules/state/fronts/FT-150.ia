@@ -1,7 +1,8 @@
-FT-150|nome=Norma de release com montagem diferida|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T01:34:21-03:00|autorizacao=condicionada
+FT-150|nome=Norma de release com montagem diferida|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T01:34:21-03:00|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-149/02.md
 origem=.ia.rules/state/requests/FT-149/request.md
 adendo=.ia.rules/state/requests/FT-149/01.md
 plano=constructor/reports/FT-149.md
 dependencias=FT-149
 objetivo=Definir a composição local e em CI na fonte distribuível.
 aceite=Rotas e controles compatíveis com a FT-146, grafo validado e assinatura causal.
+resultado=Cenário §2.2 validado no grafo e distribuição. Prosseguir na FT-151 conforme adendo 02.
