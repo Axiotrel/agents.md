@@ -1,5 +1,5 @@
 {
-  "repositoryUrl": "https://github.com/Axiotrel/agents.md",
+  "repositoryUrl": "https://github.com/Axiotrel/governance",
   "documents": ["README.md", "docs", "src/INIT-REPO.md", "src/AGENTS.md", "src/.ia.rules/agents.inc.md", "src/.ia.rules/core", "src/.ia.rules/roles", "src/.ia.rules/resources", "src/.ia.rules/scenarios", "src/.ia.rules/skills"],
   "native": ["src/.ia.rules/scenarios/content-publication/scripts/documentation-portal.ts"]
 }

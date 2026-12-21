@@ -10,11 +10,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Axiotrel/agents.md.git"
+    "url": "git+https://github.com/Axiotrel/governance.git"
   },
-  "homepage": "https://github.com/Axiotrel/agents.md#readme",
+  "homepage": "https://github.com/Axiotrel/governance#readme",
   "bugs": {
-    "url": "https://github.com/Axiotrel/agents.md/issues"
+    "url": "https://github.com/Axiotrel/governance/issues"
   },
   "main": "AGENTS.md",
   "files": [
@@ -46,8 +46,9 @@
   ],
   "agentsUpstream": {
     "schema": 1,
-    "upstreamRepository": "Axiotrel/agents.md",
+    "upstreamRepository": "Axiotrel/governance",
     "predecessorRepositories": [
+      "Axiotrel/agents.md",
       "jcempro/agents.md",
       "JeanCarloEM/agents.md"
     ]
