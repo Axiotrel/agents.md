@@ -1,4 +1,4 @@
-FT-146|nome=Release por perfil na Norma|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:43-03:00|autorizacao=humana
+FT-146|nome=Release por perfil na Norma|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T00:31:43-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#23
 issue_repo=Axiotrel/governance
 issue_number=23
@@ -11,3 +11,4 @@ plano=constructor/reports/FT-142.md
 dependencias=FT-144
 objetivo=Documentar seleção, caminhos, hooks, hashes e recuperação.
 aceite=Critérios da issue #23 nesta fase, com evidências no plano.
+resultado=Norma entregue, grafo validado com 54 nós, 53 rotas e entrada de 400 tokens.

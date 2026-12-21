@@ -641,7 +641,7 @@ objetivo=Fixar pré-condições e prova de entrega e retomada sem dependência d
 aceite=Critérios da issue #23 nesta fase, com evidências no plano.
 resultado=RCF §28 validado, critérios e pendências mapeados no plano da FT-142.
 
-FT-145|nome=Cenário de UX e prototipação|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:42-03:00|autorizacao=humana
+FT-145|nome=Cenário de UX e prototipação|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T00:31:42-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#22
 issue_repo=Axiotrel/governance
 issue_number=22
@@ -654,8 +654,9 @@ plano=constructor/reports/FT-142.md
 dependencias=FT-143
 objetivo=Projetar o contrato na rota sob demanda e conferir a descoberta.
 aceite=Critérios da issue #22 nesta fase, com evidências no plano.
+resultado=Norma entregue, grafo validado com 54 nós, 53 rotas e entrada de 400 tokens.
 
-FT-146|nome=Release por perfil na Norma|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:43-03:00|autorizacao=humana
+FT-146|nome=Release por perfil na Norma|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T00:31:43-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#23
 issue_repo=Axiotrel/governance
 issue_number=23
@@ -668,8 +669,9 @@ plano=constructor/reports/FT-142.md
 dependencias=FT-144
 objetivo=Documentar seleção, caminhos, hooks, hashes e recuperação.
 aceite=Critérios da issue #23 nesta fase, com evidências no plano.
+resultado=Norma entregue, grafo validado com 54 nós, 53 rotas e entrada de 400 tokens.
 
-FT-147|nome=Protótipo de referência e testes|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T00:31:44-03:00|autorizacao=humana
+FT-147|nome=Protótipo de referência e testes|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:44-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#22
 issue_repo=Axiotrel/governance
 issue_number=22
@@ -684,7 +686,7 @@ objetivo=Validar interação responsiva e distribuição da rota sem impor edito
 aceite=Critérios da issue #22 nesta fase, com evidências no plano.
 autorizacao_codigo=humana
 
-FT-148|nome=Montagem e verificação por perfil|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-21T00:31:45-03:00|autorizacao=humana
+FT-148|nome=Montagem e verificação por perfil|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:31:45-03:00|autorizacao=humana
 issue_id=github:Axiotrel/governance#23
 issue_repo=Axiotrel/governance
 issue_number=23
