@@ -1,7 +1,8 @@
-FT-149|nome=Contrato de montagem diferida|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T01:34:20-03:00|autorizacao=humana
+FT-149|nome=Contrato de montagem diferida|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-21T01:34:20-03:00|autorizacao=humana
 origem=.ia.rules/state/requests/FT-149/request.md
 adendo=.ia.rules/state/requests/FT-149/01.md
 plano=constructor/reports/FT-149.md
 dependencias=FT-148
 objetivo=Especificar a extensão no RCF §28.2 e preservar os dois perfis da FT-144.
 aceite=Rastreabilidade, ensaio, montagem, confirmação e atualização definidos.
+resultado=RCF §28.2.1 validado, mapa 388/380 com três pendências. FT-150 aguarda autorização após esta fase.
