@@ -1,0 +1,1 @@
+Verifique issues. Consolide-as em planejamento e implemente se forem pertinentes. Lanche release acresc6de 0.0.1. Deixo expressamente e previamente autorizado. Após, como antes, dispare chat em todos os projetos.para atualizar a governança para o novo release. Implemente sempre de forma blindada, fail-safe, evitando retrabalho e garantindo as diretrizes da governança.

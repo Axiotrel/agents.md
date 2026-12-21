@@ -604,3 +604,9 @@ autorizacao_fonte=.ia.rules/state/requests/FT-138/adendo-02.md
 objetivo=Validar a distribuição, publicar o incremento patch e atualizar este checkout pela rota oficial.
 aceite=Conferir pacote, tag, anexos, latest, fechamento, convergência e instalação.
 resultado=v0.1.22 publicada e conferida na tag df82ae9. Issue encerrada. Adoção 759068b validada pelo check oficial.
+
+FT-142|nome=Integração das issues e entrega 0.1.24|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-21T00:29:00-03:00|autorizacao=humana
+origem=.ia.rules/state/requests/FT-142/request.md
+plano=constructor/reports/FT-142.md
+objetivo=Reconciliar upstream, coordenar as issues 22 e 23 e publicar o patch após validação.
+aceite=Provar distribuição, anexos, adoção e encaminhamento isolado aos consumidores.
