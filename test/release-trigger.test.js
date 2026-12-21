@@ -25,6 +25,7 @@ assert.throws(() => assertPreflight({
 }), /WORKTREE_NAO_LIMPO: M src\/runtime\.ts/u);
 
 require("./product-release.test");
+require("./product-ci-release.test");
 process.stdout.write("RELEASE_TRIGGER_POLICY_OK\n");
 
 const { assertReleaseAssets } = require("../.ia.rules/core/runtime/scripts/release-trigger-policy");
