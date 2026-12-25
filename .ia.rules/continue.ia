@@ -740,3 +740,43 @@ dependencias=FT-151
 objetivo=Validar fonte e distribuição, publicar somente com alteração do produto e encaminhar atualizações.
 aceite=Evidência de testes, patch, SHA, tag, anexos, recibos e bloqueios por raiz.
 resultado=v0.1.25 publicada, confirmada e adotada em c4103fa. Dez despachos únicos. Recibos em .ia.rules/cache/FT-152-receipts.json.
+
+FT-153|nome=Normatizar o ciclo de levantamento, prototipação e implementação de WebApps na governança|escopo=Tecnico|prioridade=alta|status=em_andamento|inicio=20261225.054547|atualizacao=20261225.054547
+objetivo=Implementar a issue aprovada github:Axiotrel/governance#25 com rastreabilidade ate o release.
+issue_id=github:Axiotrel/governance#25
+issue_repo=Axiotrel/governance
+issue_number=25
+issue_url=https://github.com/Axiotrel/governance/issues/25
+issue_state=aprovada
+release=pendente
+1/3 Analise e plano [pendente]
+  1/2 Validar escopo e criterios de aceite da issue [pendente]
+  2/2 Atualizar plano e contratos aplicaveis [pendente]
+2/3 Implementacao e validacao [pendente]
+  1/2 Implementar sem regressao [pendente]
+  2/2 Executar validacoes proporcionais [pendente]
+3/3 Entrega [pendente]
+  1/2 Commitar e publicar desenvolvimento [pendente]
+  2/2 Incluir em release e encerrar issue [pendente]
+pendencias=Iniciar desenvolvimento e executar o plano da issue.
+origem=.ia.rules/state/requests/FT-153/request.md
+
+FT-154|nome=Investigar e normatizar ciclos iterativos de desenvolvimento e validação agentiva na governança|escopo=Tecnico|prioridade=alta|status=em_andamento|inicio=20261225.054547|atualizacao=20261225.054547
+objetivo=Implementar a issue aprovada github:Axiotrel/governance#26 com rastreabilidade ate o release.
+issue_id=github:Axiotrel/governance#26
+issue_repo=Axiotrel/governance
+issue_number=26
+issue_url=https://github.com/Axiotrel/governance/issues/26
+issue_state=aprovada
+release=pendente
+1/3 Analise e plano [pendente]
+  1/2 Validar escopo e criterios de aceite da issue [pendente]
+  2/2 Atualizar plano e contratos aplicaveis [pendente]
+2/3 Implementacao e validacao [pendente]
+  1/2 Implementar sem regressao [pendente]
+  2/2 Executar validacoes proporcionais [pendente]
+3/3 Entrega [pendente]
+  1/2 Commitar e publicar desenvolvimento [pendente]
+  2/2 Incluir em release e encerrar issue [pendente]
+pendencias=Iniciar desenvolvimento e executar o plano da issue.
+origem=.ia.rules/state/requests/FT-154/request.md
