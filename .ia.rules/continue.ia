@@ -780,3 +780,43 @@ release=pendente
   2/2 Incluir em release e encerrar issue [pendente]
 pendencias=Iniciar desenvolvimento e executar o plano da issue.
 origem=.ia.rules/state/requests/FT-154/request.md
+
+FT-155|nome=Criar cenário de desenvolvimento para comunicação distribuída entre dispositivos e exibição secundária|escopo=Tecnico|prioridade=alta|status=em_andamento|inicio=20261225.054606|atualizacao=20261225.054606
+objetivo=Implementar a issue aprovada github:Axiotrel/governance#27 com rastreabilidade ate o release.
+issue_id=github:Axiotrel/governance#27
+issue_repo=Axiotrel/governance
+issue_number=27
+issue_url=https://github.com/Axiotrel/governance/issues/27
+issue_state=aprovada
+release=pendente
+1/3 Analise e plano [pendente]
+  1/2 Validar escopo e criterios de aceite da issue [pendente]
+  2/2 Atualizar plano e contratos aplicaveis [pendente]
+2/3 Implementacao e validacao [pendente]
+  1/2 Implementar sem regressao [pendente]
+  2/2 Executar validacoes proporcionais [pendente]
+3/3 Entrega [pendente]
+  1/2 Commitar e publicar desenvolvimento [pendente]
+  2/2 Incluir em release e encerrar issue [pendente]
+pendencias=Iniciar desenvolvimento e executar o plano da issue.
+origem=.ia.rules/state/requests/FT-155/request.md
+
+FT-156|nome=Normatizar ciclos contínuos de revisão crítica, prevenção de retrabalho e conformidade nas execuções agentivas|escopo=Tecnico|prioridade=alta|status=em_andamento|inicio=20261225.054606|atualizacao=20261225.054606
+objetivo=Implementar a issue aprovada github:Axiotrel/governance#28 com rastreabilidade ate o release.
+issue_id=github:Axiotrel/governance#28
+issue_repo=Axiotrel/governance
+issue_number=28
+issue_url=https://github.com/Axiotrel/governance/issues/28
+issue_state=aprovada
+release=pendente
+1/3 Analise e plano [pendente]
+  1/2 Validar escopo e criterios de aceite da issue [pendente]
+  2/2 Atualizar plano e contratos aplicaveis [pendente]
+2/3 Implementacao e validacao [pendente]
+  1/2 Implementar sem regressao [pendente]
+  2/2 Executar validacoes proporcionais [pendente]
+3/3 Entrega [pendente]
+  1/2 Commitar e publicar desenvolvimento [pendente]
+  2/2 Incluir em release e encerrar issue [pendente]
+pendencias=Iniciar desenvolvimento e executar o plano da issue.
+origem=.ia.rules/state/requests/FT-156/request.md
